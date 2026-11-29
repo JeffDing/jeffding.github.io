@@ -1,5 +1,3 @@
-# 昇腾NPU体验MiniMax\-H3\-image
-
 # 环境介绍
 
 平台：HiDevLab
