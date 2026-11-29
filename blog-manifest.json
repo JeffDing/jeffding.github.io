@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-29T21:26:46",
+  "generatedAt": "2026-11-29T21:37:47",
   "posts": [
     {
       "slug": "昇腾NPU体验MiniMax-H3-image",
       "title": "昇腾NPU体验MiniMax-H3-image",
       "date": "2026-11-29",
-      "summary": "昇腾NPU体验MiniMax\\-H3\\-image 环境介绍 平台：HiDevLab NPU：1\\Ascend910C CANN：9\\.1\\.0 VLLM：0\\.32\\.0\\+empty VLLM\\-Ascend：0\\…",
+      "summary": "环境介绍 平台：HiDevLab NPU：1\\Ascend910C CANN：9\\.1\\.0 VLLM：0\\.32\\.0\\+empty VLLM\\-Ascend：0\\.19\\.1rc2 镜像：vLLM\\-Omni\\0\\…",
       "readingTime": 1
     },
     {
