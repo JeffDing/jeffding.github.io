@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:37:48",
+  "generatedAt": "2026-11-30T04:45:15",
   "certificates": [
     {
       "name": "2025昇腾优秀开发者",
@@ -17,6 +17,18 @@
       "name": "2026华为云云享专家",
       "file": "2026华为云云享专家.jpg",
       "src": "content/certificates/2026华为云云享专家.jpg",
+      "ext": "jpg"
+    },
+    {
+      "name": "2026年度昇腾优秀布道师",
+      "file": "2026年度昇腾优秀布道师.jpg",
+      "src": "content/certificates/2026年度昇腾优秀布道师.jpg",
+      "ext": "jpg"
+    },
+    {
+      "name": "2026年度昇腾优秀开源贡献者",
+      "file": "2026年度昇腾优秀开源贡献者.jpg",
+      "src": "content/certificates/2026年度昇腾优秀开源贡献者.jpg",
       "ext": "jpg"
     },
     {
