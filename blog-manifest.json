@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-29T21:37:47",
+  "generatedAt": "2026-11-30T04:45:14",
   "posts": [
     {
       "slug": "昇腾NPU体验MiniMax-H3-image",
       "title": "昇腾NPU体验MiniMax-H3-image",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "summary": "环境介绍 平台：HiDevLab NPU：1\\Ascend910C CANN：9\\.1\\.0 VLLM：0\\.32\\.0\\+empty VLLM\\-Ascend：0\\.19\\.1rc2 镜像：vLLM\\-Omni\\0\\…",
       "readingTime": 1
     },
     {
       "slug": "Ascend 950使用SGLANG部署模型",
       "title": "Ascend 950使用SGLANG部署模型",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "summary": "环境配置 环境信息 Python：3.12 CANN版本：CANN9.1.0 Torch：2.10.0+cpu TorchNPU：2.10.0.post6 SGLang：0.5.21+npu sgl\\kernel\\npu…",
       "readingTime": 3
     }
