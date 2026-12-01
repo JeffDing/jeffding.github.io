@@ -2,15 +2,10 @@
 
 平台：HiDevLab
 
-NPU：1\*Ascend910C
+NPU：1*Ascend910C
 
-CANN：9\.1\.0
+CANN：9.1.0
 
-VLLM：0\.32\.0\+empty
-
-VLLM\-Ascend：0\.19\.1rc2
-
-镜像：vLLM\-Omni\_0\.32\.0
 
 # 环境配置
 
@@ -39,7 +34,7 @@ pip install torch==2.10 torchvision torchaudio==2.10 --index-url https://downloa
 pip install torch-npu==2.10.post7
 ```
 
-## 安装Triton\-Ascend
+## 安装Triton-Ascend
 
 ```Bash
 pip uninstall -y triton triton-ascend
@@ -63,7 +58,7 @@ a3：flash-linear-attention-npu-a3
 
 模型地址：
 
-https://www\.modelscope\.cn/models/MiniMax/MiniMax\-H3\-Image
+https://www.modelscope.cn/models/MiniMax/MiniMax-H3-Image
 
 ```Bash
 pip install modelscope
@@ -101,7 +96,7 @@ cd ..
 pip install cann-shmem  --index-url https://ascend.devcloud.huaweicloud.com/cann/pypi/simple/
 ```
 
-## 安装VLLM\-Omni
+## 安装VLLM-Omni
 
 ```Bash
 git clone https://github.com/vllm-project/vllm-omni --depth 1
@@ -262,23 +257,23 @@ curl -fsS http://127.0.0.1:8000/v1/images/edits \
 
 # 参考资料
 
-**MiniMax H3\-Image使用指南：**
+**MiniMax H3-Image使用指南：**
 
-https://gitcode\.com/Ascend/MindIE\-SD/blob/dev/examples/minimax\-h3\-image/infer\.md
+https://gitcode.com/Ascend/MindIE-SD/blob/dev/examples/minimax-h3-image/infer.md
 
-**MiniMax H3\-Image官方模型与示例：**
+**MiniMax H3-Image官方模型与示例：**
 
-https://huggingface\.co/MiniMaxAI/MiniMax\-H3\-Image
+https://huggingface.co/MiniMaxAI/MiniMax-H3-Image
 
-**vLLM\-Omni开源仓库：**
+**vLLM-Omni开源仓库：**
 
-https://github\.com/vllm\-project/vllm\-omni
+https://github.com/vllm-project/vllm-omni
 
 **MindIE SD开源社区：**
 
-https://gitcode\.com/Ascend/MindIE\-SD
+https://gitcode.com/Ascend/MindIE-SD
 
-**昇腾基于vLLM\-Omni x MindIE SD支持Minimax H3\-Image，4K生图进入秒级时代：**
+**昇腾基于vLLM-Omni x MindIE SD支持Minimax H3-Image，4K生图进入秒级时代：**
 
 https://mp\.weixin\.qq\.com/s/lmvu1lOHPa2T\_CA2NL\-GBw
 
