@@ -12,7 +12,7 @@ TorchNPU：2.10.0.post6
 
 SGLang：0.5.21+npu
 
-sgl\_kernel\_npu：2026.9.0
+sgl_kernel_npu：2026.9.0
 
 
 ## 安装libGL
@@ -40,7 +40,7 @@ pip install triton-ascend==3.2.2 --extra-index-url=https://triton-ascend.osinfra
 pip install memfabric-hybrid==1.2.1
 mfcli kernel install --soc-version A5
 pip install memfabric-zbal==1.1.3
-pip install memcache\_hybrid==1.2.1
+pip install memcache_hybrid==1.2.1
 ```
 
 ## 安装SGL-Kernel
@@ -54,11 +54,11 @@ git clone https://github.com/sgl-project/sgl-kernel-npu --depth 1
 cd sgl-kernel-npu
 bash build.sh -a deepep Ascend950
 
-pip install output/deep\_ep-1.0.0+d9261669.cann.9.1.0.beta.3.b100-cp312-cp312-linux\_aarch64.whl
+pip install output/deep_ep-1.0.0+d9261669.cann.9.1.0.beta.3.b100-cp312-cp312-linux_aarch64.whl
 
 # 安装SGL-Kernel
 bash build.sh -a kernels Ascend950
-pip install output/sgl\_kernel\_npu-2026.9.0-cp312-cp312-linux\_aarch64.whl
+pip install output/sgl_kernel_npu-2026.9.0-cp312-cp312-linux_aarch64.whl
 ```
 
 ## 从源码安装 SGLang
@@ -66,8 +66,8 @@ pip install output/sgl\_kernel\_npu-2026.9.0-cp312-cp312-linux\_aarch64.whl
 ```Plain Text
 git clone https://github.com/sgl-project/sglang.git --depth 1
 cd sglang
-mv python/pyproject\_npu.toml python/pyproject.toml
-pip install -e python\[all\_npu]
+mv python/pyproject_npu.toml python/pyproject.toml
+pip install -e python[all_npu]
 ```
 
 # DeepSeek-V4-FLASH-0731
@@ -77,7 +77,7 @@ pip install -e python\[all\_npu]
 CPU：
 
 ```YAML
-Architecture:             x86\_64
+Architecture:             x86_64
   CPU op-mode(s):         32-bit, 64-bit
   Address sizes:          52 bits physical, 57 bits virtual
   Byte Order:             Little Endian
@@ -96,17 +96,17 @@ Vendor ID:                AuthenticAMD
     CPU min MHz:          1500.0000
     BogoMIPS:             6590.27
     Flags:                fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx 
-                          mmxext fxsr\_opt pdpe1gb rdtscp lm constant\_tsc rep\_good amd\_lbr\_v2 nopl xtopology nonstop\_tsc cpuid extd\_apicid 
-                          aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 pcid sse4\_1 sse4\_2 x2apic movbe popcnt aes xsave avx f16c r
-                          drand lahf\_lm cmp\_legacy svm extapic cr8\_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topo
-                          ext perfctr\_core perfctr\_nb bpext perfctr\_llc mwaitx cpb cat\_l3 cdp\_l3 hw\_pstate ssbd mba perfmon\_v2 ibrs ibpb s
-                          tibp ibrs\_enhanced vmmcall fsgsbase tsc\_adjust bmi1 avx2 smep bmi2 erms invpcid cqm rdt\_a avx512f avx512dq rdsee
-                          d adx smap avx512ifma clflushopt clwb avx512cd sha\_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm\_llc c
-                          qm\_occup\_llc cqm\_mbm\_total cqm\_mbm\_local avx\_vnni avx512\_bf16 clzero irperf xsaveerptr rdpru wbnoinvd amd\_ppin c
-                          ppc arat npt lbrv svm\_lock nrip\_save tsc\_scale vmcb\_clean flushbyasid decodeassists pausefilter pfthreshold avic
-                           v\_vmsave\_vmload vgif x2avic v\_spec\_ctrl vnmi idle\_hlt avx512vbmi umip pku ospke avx512\_vbmi2 gfni vaes vpclmulq
-                          dq avx512\_vnni avx512\_bitalg avx512\_vpopcntdq la57 rdpid bus\_lock\_detect movdiri movdir64b overflow\_recov succor
-                           smca fsrm avx512\_vp2intersect flush\_l1d debug\_swap csv3 prefetchi amd\_lbr\_pmc\_freeze tsa\_sq\_no tsa\_l1\_no abmc
+                          mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good amd_lbr_v2 nopl xtopology nonstop_tsc cpuid extd_apicid 
+                          aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c r
+                          drand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topo
+                          ext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpb cat_l3 cdp_l3 hw_pstate ssbd mba perfmon_v2 ibrs ibpb s
+                          tibp ibrs_enhanced vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdsee
+                          d adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc c
+                          qm_occup_llc cqm_mbm_total cqm_mbm_local avx_vnni avx512_bf16 clzero irperf xsaveerptr rdpru wbnoinvd amd_ppin c
+                          ppc arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic
+                           v_vmsave_vmload vgif x2avic v_spec_ctrl vnmi idle_hlt avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulq
+                          dq avx512_vnni avx512_bitalg avx512_vpopcntdq la57 rdpid bus_lock_detect movdiri movdir64b overflow_recov succor
+                           smca fsrm avx512_vp2intersect flush_l1d debug_swap csv3 prefetchi amd_lbr_pmc_freeze tsa_sq_no tsa_l1_no abmc
 Virtualization features:  
   Virtualization:         AMD-V
 Caches (sum of all):      
@@ -129,7 +129,7 @@ Vulnerabilities:
   Retbleed:               Not affected
   Spec rstack overflow:   Not affected
   Spec store bypass:      Mitigation; Speculative Store Bypass disabled via prctl
-  Spectre v1:             Mitigation; usercopy/swapgs barriers and \_\_user pointer sanitization
+  Spectre v1:             Mitigation; usercopy/swapgs barriers and __user pointer sanitization
   Spectre v2:             Vulnerable: eIBRS with unprivileged eBPF
   Srbds:                  Not affected
   Tsa:                    Not affected
@@ -137,7 +137,7 @@ Vulnerabilities:
   Vmscape:                Not affected
 ```
 
-NPU：4\*Ascend950PR
+NPU：4*Ascend950PR
 
 ```YAML
 +-------------------------------------------------------------------------------------------------+
@@ -178,65 +178,65 @@ NPU：4\*Ascend950PR
 ```Bash
 # ============================================================
 # Before running, update the following variable:
-#   MODEL\_PATH: path to the model weights directory
+#   MODEL_PATH: path to the model weights directory
 # ============================================================
 
-MODEL\_PATH=/workspace/shared\_assets/OssSGLangMeetup/model/DeepSeek-V4-Flash-0731
+MODEL_PATH=/workspace/shared_assets/OssSGLangMeetup/model/DeepSeek-V4-Flash-0731
 
-MODEL\_PATH=/home/openmind/models/DeepSeek-V4-Flash-0731
-source /usr/local/Ascend/ascend-toolkit/latest/set\_env.sh
-source /usr/local/Ascend/nnal/atb/set\_env.sh
-source /usr/local/Ascend/ascend-toolkit/latest/opp/vendors/customize/bin/set\_env.bash
-source /usr/local/Ascend/ascend-toolkit/latest/opp/vendors/custom\_transformer/bin/set\_env.bash
+MODEL_PATH=/home/openmind/models/DeepSeek-V4-Flash-0731
+source /usr/local/Ascend/ascend-toolkit/latest/set_env.sh
+source /usr/local/Ascend/nnal/atb/set_env.sh
+source /usr/local/Ascend/ascend-toolkit/latest/opp/vendors/customize/bin/set_env.bash
+source /usr/local/Ascend/ascend-toolkit/latest/opp/vendors/custom_transformer/bin/set_env.bash
 
-export ASCEND\_CUSTOM\_OPP\_PATH=/usr/local/Ascend/extra-ops/vendors/custom\_transformer/:$ASCEND\_CUSTOM\_OPP\_PATH
-export DEEPEP\_HCCL\_BUFFSIZE=1600
-export DEEPEP\_NORMAL\_COMBINE\_ENABLE\_LONG\_SEQ=1
-export DEEPEP\_NORMAL\_LONG\_SEQ\_PER\_ROUND\_TOKENS=2048
-export DEEPEP\_NORMAL\_LONG\_SEQ\_ROUND=16
-export FORCE\_DRAFT\_MODEL\_NON\_QUANT=1
-export LD\_LIBRARY\_PATH=/usr/local/Ascend/extra-ops/vendors/custom\_transformer/op\_api/lib:$LD\_LIBRARY\_PATH
-export PYTORCH\_NPU\_ALLOC\_CONF=expandable\_segments:True
-export SGLANG\_DEEPEP\_NUM\_MAX\_DISPATCH\_TOKENS\_PER\_RANK=160
-export SGLANG\_DSPARK\_A5\_EXTRA\_OPS\_SO=/usr/local/Ascend/extra-ops/vllm\_ascend\_C.cpython-312-x86\_64-linux-gnu.so
-export SGLANG\_DSPARK\_FAST\_KERNEL=0
-export SGLANG\_ENABLE\_OVERLAP\_PLAN\_STREAM=1
-export SGLANG\_ENABLE\_SPEC\_V2=1
-export SGLANG\_ENABLE\_WAR\_BARRIER=1
-export SGLANG\_FORCE\_COARSE\_WAR\_BARRIER=1
-export SGLANG\_OPT\_BF16\_FP32\_GEMM\_ALGO=torch
-export SGLANG\_OPT\_DEEPGEMM\_HC\_PRENORM=False
-export SGLANG\_OPT\_FP8\_WO\_A\_GEMM=False
-export SGLANG\_OPT\_FUSE\_WQA\_WKV=0
-export SGLANG\_OPT\_USE\_FUSED\_HASH\_TOPK=False
-export SGLANG\_OPT\_USE\_OVERLAP\_STORE\_CACHE=False
-export SGLANG\_OPT\_USE\_TILELANG\_MHC\_POST=False
-export SGLANG\_OPT\_USE\_TILELANG\_MHC\_PRE=False
-export SGLANG\_SET\_CPU\_AFFINITY=1
-export STREAMS\_PER\_DEVICE=32
+export ASCEND_CUSTOM_OPP_PATH=/usr/local/Ascend/extra-ops/vendors/custom_transformer/:$ASCEND_CUSTOM_OPP_PATH
+export DEEPEP_HCCL_BUFFSIZE=1600
+export DEEPEP_NORMAL_COMBINE_ENABLE_LONG_SEQ=1
+export DEEPEP_NORMAL_LONG_SEQ_PER_ROUND_TOKENS=2048
+export DEEPEP_NORMAL_LONG_SEQ_ROUND=16
+export FORCE_DRAFT_MODEL_NON_QUANT=1
+export LD_LIBRARY_PATH=/usr/local/Ascend/extra-ops/vendors/custom_transformer/op_api/lib:$LD_LIBRARY_PATH
+export PYTORCH_NPU_ALLOC_CONF=expandable_segments:True
+export SGLANG_DEEPEP_NUM_MAX_DISPATCH_TOKENS_PER_RANK=160
+export SGLANG_DSPARK_A5_EXTRA_OPS_SO=/usr/local/Ascend/extra-ops/vllm_ascend_C.cpython-312-x86_64-linux-gnu.so
+export SGLANG_DSPARK_FAST_KERNEL=0
+export SGLANG_ENABLE_OVERLAP_PLAN_STREAM=1
+export SGLANG_ENABLE_SPEC_V2=1
+export SGLANG_ENABLE_WAR_BARRIER=1
+export SGLANG_FORCE_COARSE_WAR_BARRIER=1
+export SGLANG_OPT_BF16_FP32_GEMM_ALGO=torch
+export SGLANG_OPT_DEEPGEMM_HC_PRENORM=False
+export SGLANG_OPT_FP8_WO_A_GEMM=False
+export SGLANG_OPT_FUSE_WQA_WKV=0
+export SGLANG_OPT_USE_FUSED_HASH_TOPK=False
+export SGLANG_OPT_USE_OVERLAP_STORE_CACHE=False
+export SGLANG_OPT_USE_TILELANG_MHC_POST=False
+export SGLANG_OPT_USE_TILELANG_MHC_PRE=False
+export SGLANG_SET_CPU_AFFINITY=1
+export STREAMS_PER_DEVICE=32
 
-python -m sglang.launch\_server \\
-    --model-path "${MODEL\_PATH}" \\
-    --page-size 128 \\
-    --tp-size 4 \\
-    --trust-remote-code \\
-    --device npu \\
-    --attention-backend dsv4 \\
-    --watchdog-timeout 9000 \\
-    --host 127.0.0.1 --port 6688 \\
-    --mem-fraction-static 0.72 \\
-    --max-running-requests 64 \\
-    --chunked-prefill-size 65536 \\
-    --max-prefill-tokens 65536 \\
-    --cuda-graph-bs-decode 1 2 4 8 16 \\
-    --enable-dp-lm-head \\
-    --disable-radix-cache \\
-    --enable-dp-attention --dp-size 4 \\
-    --reasoning-parser deepseek-v4 \\
-    --speculative-algorithm DSPARK \\
-    --speculative-draft-attention-backend ascend \\
-    --speculative-num-draft-tokens 6 \\
-    --speculative-dspark-block-size 5 \\
+python -m sglang.launch_server \
+    --model-path "${MODEL_PATH}" \
+    --page-size 128 \
+    --tp-size 4 \
+    --trust-remote-code \
+    --device npu \
+    --attention-backend dsv4 \
+    --watchdog-timeout 9000 \
+    --host 127.0.0.1 --port 6688 \
+    --mem-fraction-static 0.72 \
+    --max-running-requests 64 \
+    --chunked-prefill-size 65536 \
+    --max-prefill-tokens 65536 \
+    --cuda-graph-bs-decode 1 2 4 8 16 \
+    --enable-dp-lm-head \
+    --disable-radix-cache \
+    --enable-dp-attention --dp-size 4 \
+    --reasoning-parser deepseek-v4 \
+    --speculative-algorithm DSPARK \
+    --speculative-draft-attention-backend ascend \
+    --speculative-num-draft-tokens 6 \
+    --speculative-dspark-block-size 5 \
     --quantization modelslim
 ```
 
@@ -249,17 +249,13 @@ python -m sglang.launch\_server \\
 #   PORT: the server port number (e.g., 6688)
 # ============================================================
 
-curl http://127.0.0.1:6688/v1/chat/completions \\
-    -H "Content-Type: application/json" \\
+curl http://127.0.0.1:6688/v1/chat/completions \
+    -H "Content-Type: application/json" \
     -d '{
         "model": "deepseek-v4-flash",
-        "messages": \[{"role": "user", "content": "简单讲述一下华为昇腾950PR这个算力?"}]
+        "messages": [{"role": "user", "content": "简单讲述一下华为昇腾950PR这个算力?"}]
     }'
 ```
-
-运行结果
-
-!\[Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZDJkNTQ0OTU1ZGMwN2M0YWU1YmRkMzQzOTY0ZmViMWZfNGY5OGNhZDZmNTE2OTE3NTY4MWNmN2E3MGZhOWYzM2RfSUQ6NzcwNzgyMzg3ODcxMzkwNDEyMV8xNzk1MzM3MzgzOjE3OTU0MjM3ODNfVjM)
 
 ## 性能调优
 
@@ -268,68 +264,68 @@ curl http://127.0.0.1:6688/v1/chat/completions \\
 #### 部署命令
 
 ```Plain Text
-MODEL\_PATH=/workspace/shared\_assets/OssSGLangMeetup/model/DeepSeek-V4-Flash-0731
+MODEL_PATH=/workspace/shared_assets/OssSGLangMeetup/model/DeepSeek-V4-Flash-0731
 
-source /usr/local/Ascend/ascend-toolkit/latest/set\_env.sh
-source /usr/local/Ascend/nnal/atb/set\_env.sh
-source /usr/local/Ascend/ascend-toolkit/latest/opp/vendors/customize/bin/set\_env.bash
-source /usr/local/Ascend/ascend-toolkit/latest/opp/vendors/custom\_transformer/bin/set\_env.bash
+source /usr/local/Ascend/ascend-toolkit/latest/set_env.sh
+source /usr/local/Ascend/nnal/atb/set_env.sh
+source /usr/local/Ascend/ascend-toolkit/latest/opp/vendors/customize/bin/set_env.bash
+source /usr/local/Ascend/ascend-toolkit/latest/opp/vendors/custom_transformer/bin/set_env.bash
 
-export ASCEND\_CUSTOM\_OPP\_PATH=/usr/local/Ascend/extra-ops/vendors/custom\_transformer/:$ASCEND\_CUSTOM\_OPP\_PATH
-export DEEPEP\_HCCL\_BUFFSIZE=1600
-export DEEPEP\_NORMAL\_COMBINE\_ENABLE\_LONG\_SEQ=1
-export DEEPEP\_NORMAL\_LONG\_SEQ\_PER\_ROUND\_TOKENS=2048
-export DEEPEP\_NORMAL\_LONG\_SEQ\_ROUND=16
-export FORCE\_DRAFT\_MODEL\_NON\_QUANT=1
-export INF\_NAN\_MODE\_FORCE\_DISABLE=1
-export LD\_LIBRARY\_PATH=/usr/local/Ascend/extra-ops/vendors/custom\_transformer/op\_api/lib:$LD\_LIBRARY\_PATH
-export PYTORCH\_NPU\_ALLOC\_CONF=expandable\_segments:True
-export SGLANG\_DEEPEP\_NUM\_MAX\_DISPATCH\_TOKENS\_PER\_RANK=32
-export SGLANG\_DSPARK\_A5\_EXTRA\_OPS\_SO=/usr/local/Ascend/extra-ops/vllm\_ascend\_C.cpython-312-x86\_64-linux-gnu.so
-export SGLANG\_DSPARK\_FAST\_KERNEL=0
-export SGLANG\_ENABLE\_OVERLAP\_PLAN\_STREAM=1
-export SGLANG\_ENABLE\_SPEC\_V2=1
-export SGLANG\_ENABLE\_WAR\_BARRIER=1
-export SGLANG\_FORCE\_COARSE\_WAR\_BARRIER=1
-export SGLANG\_NPU\_USE\_MULTI\_STREAM=1
-export SGLANG\_OPT\_BF16\_FP32\_GEMM\_ALGO=torch
-export SGLANG\_OPT\_DEEPGEMM\_HC\_PRENORM=False
-export SGLANG\_OPT\_FP8\_WO\_A\_GEMM=False
-export SGLANG\_OPT\_FUSE\_WQA\_WKV=0
-export SGLANG\_OPT\_USE\_FUSED\_HASH\_TOPK=False
-export SGLANG\_OPT\_USE\_OVERLAP\_STORE\_CACHE=False
-export SGLANG\_OPT\_USE\_TILELANG\_MHC\_POST=False
-export SGLANG\_OPT\_USE\_TILELANG\_MHC\_PRE=False
-export SGLANG\_SET\_CPU\_AFFINITY=1
-export STREAMS\_PER\_DEVICE=32
+export ASCEND_CUSTOM_OPP_PATH=/usr/local/Ascend/extra-ops/vendors/custom_transformer/:$ASCEND_CUSTOM_OPP_PATH
+export DEEPEP_HCCL_BUFFSIZE=1600
+export DEEPEP_NORMAL_COMBINE_ENABLE_LONG_SEQ=1
+export DEEPEP_NORMAL_LONG_SEQ_PER_ROUND_TOKENS=2048
+export DEEPEP_NORMAL_LONG_SEQ_ROUND=16
+export FORCE_DRAFT_MODEL_NON_QUANT=1
+export INF_NAN_MODE_FORCE_DISABLE=1
+export LD_LIBRARY_PATH=/usr/local/Ascend/extra-ops/vendors/custom_transformer/op_api/lib:$LD_LIBRARY_PATH
+export PYTORCH_NPU_ALLOC_CONF=expandable_segments:True
+export SGLANG_DEEPEP_NUM_MAX_DISPATCH_TOKENS_PER_RANK=32
+export SGLANG_DSPARK_A5_EXTRA_OPS_SO=/usr/local/Ascend/extra-ops/vllm_ascend_C.cpython-312-x86_64-linux-gnu.so
+export SGLANG_DSPARK_FAST_KERNEL=0
+export SGLANG_ENABLE_OVERLAP_PLAN_STREAM=1
+export SGLANG_ENABLE_SPEC_V2=1
+export SGLANG_ENABLE_WAR_BARRIER=1
+export SGLANG_FORCE_COARSE_WAR_BARRIER=1
+export SGLANG_NPU_USE_MULTI_STREAM=1
+export SGLANG_OPT_BF16_FP32_GEMM_ALGO=torch
+export SGLANG_OPT_DEEPGEMM_HC_PRENORM=False
+export SGLANG_OPT_FP8_WO_A_GEMM=False
+export SGLANG_OPT_FUSE_WQA_WKV=0
+export SGLANG_OPT_USE_FUSED_HASH_TOPK=False
+export SGLANG_OPT_USE_OVERLAP_STORE_CACHE=False
+export SGLANG_OPT_USE_TILELANG_MHC_POST=False
+export SGLANG_OPT_USE_TILELANG_MHC_PRE=False
+export SGLANG_SET_CPU_AFFINITY=1
+export STREAMS_PER_DEVICE=32
 
-echo performance | tee /sys/devices/system/cpu/cpu\*/cpufreq/scaling\_governor
+echo performance | tee /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor
 sysctl -w vm.swappiness=0
-sysctl -w kernel.numa\_balancing=0
-sysctl -w kernel.sched\_migration\_cost\_ns=50000
+sysctl -w kernel.numa_balancing=0
+sysctl -w kernel.sched_migration_cost_ns=50000
 
-python -m sglang.launch\_server \\
-    --model-path "${MODEL\_PATH}" \\
-    --page-size 128 \\
-    --tp-size 4 \\
-    --trust-remote-code \\
-    --device npu \\
-    --attention-backend dsv4 \\
-    --watchdog-timeout 9000 \\
-    --host 127.0.0.1 --port 6688 \\
-    --mem-fraction-static 0.72 \\
-    --max-running-requests 16 \\
-    --chunked-prefill-size 32768 \\
-    --max-prefill-tokens 32768 \\
-    --cuda-graph-bs-decode 1 2 4 6 8 \\
-    --enable-dp-lm-head \\
-    --enable-dp-attention --dp-size 4 \\
-    --moe-a2a-backend deepep \\
-    --deepep-mode auto \\
-    --reasoning-parser deepseek-v4 \\
-    --speculative-algorithm DSPARK \\
-    --speculative-draft-attention-backend ascend \\
-    --speculative-num-draft-tokens 6 \\
+python -m sglang.launch_server \
+    --model-path "${MODEL_PATH}" \
+    --page-size 128 \
+    --tp-size 4 \
+    --trust-remote-code \
+    --device npu \
+    --attention-backend dsv4 \
+    --watchdog-timeout 9000 \
+    --host 127.0.0.1 --port 6688 \
+    --mem-fraction-static 0.72 \
+    --max-running-requests 16 \
+    --chunked-prefill-size 32768 \
+    --max-prefill-tokens 32768 \
+    --cuda-graph-bs-decode 1 2 4 6 8 \
+    --enable-dp-lm-head \
+    --enable-dp-attention --dp-size 4 \
+    --moe-a2a-backend deepep \
+    --deepep-mode auto \
+    --reasoning-parser deepseek-v4 \
+    --speculative-algorithm DSPARK \
+    --speculative-draft-attention-backend ascend \
+    --speculative-num-draft-tokens 6 \
     --speculative-dspark-block-size 5
 ```
 
@@ -338,62 +334,62 @@ python -m sglang.launch\_server \\
 |参数|原值|新值|原因|
 |-|-|-|-|
 |`--disable-radix-cache`|开启|删除|90% 共享前缀必须靠 radix cache 命中；关闭后每条请求全量 prefill 128k，用例失真|
-|`SGLANG\_DEEPEP\_NUM\_MAX\_DISPATCH\_TOKENS\_PER\_RANK`|160|32|官方公式：per-rank 并发 × draft = (16/4)×6 = 24，32 留余量；160 每步 padding，抬高 TPOT|
+|`SGLANG_DEEPEP_NUM_MAX_DISPATCH_TOKENS_PER_RANK`|160|32|官方公式：per-rank 并发 × draft = (16/4)×6 = 24，32 留余量；160 每步 padding，抬高 TPOT|
 |`--max-running-requests`|64|16|128k KV 占用大；dp4 下每 rank 4 并发，TPOT 更稳|
 |`--chunked-prefill-size`|65536|32768|长 prefill 切片，减少对 decode 的阻塞；降低激活显存|
 |`--max-prefill-tokens`|65536|32768|与 chunk 对齐；90% 命中后实际仅约 12800 token，单批完成|
 |`--cuda-graph-bs-decode`|1 2 4 8 16|1 2 4 6 8|按 per-rank 4 并发覆盖并留扫描余量，减少 graph 捕获显存|
-|`SGLANG\_NPU\_USE\_MULTI\_STREAM`|未设|1|官方 DeepSeek-V4-Flash 配置项，共享专家与路由专家重叠执行|
+|`SGLANG_NPU_USE_MULTI_STREAM`|未设|1|官方 DeepSeek-V4-Flash 配置项，共享专家与路由专家重叠执行|
 |`--moe-a2a-backend` / `--deepep-mode`|未显式|deepep / auto|对齐官方 V4-Flash 8P 混合部署配置|
-|`INF\_NAN\_MODE\_FORCE\_DISABLE`|未设|1|官方 V4-Flash 配置项，关闭 INF/NAN 检查开销|
+|`INF_NAN_MODE_FORCE_DISABLE`|未设|1|官方 V4-Flash 配置项，关闭 INF/NAN 检查开销|
 
 #### 精度测试
 
 ```Bash
 pip install sgl-eval
-sgl-eval run gsm8k \\
- --model /workspace/shared\_assets/OssSGLangMeetup/model/DeepSeek-V4-Flash-0731 \\
- --base-url http://127.0.0.1:6688/v1 \\
+sgl-eval run gsm8k \
+ --model /workspace/shared_assets/OssSGLangMeetup/model/DeepSeek-V4-Flash-0731 \
+ --base-url http://127.0.0.1:6688/v1 \
  --num-examples 10 --max-tokens 2048
 ```
 
 运行结果
 
 ```Plain Text
-Run directory: /root/.sgl\_eval/sgl\_eval\_gsm8k\_20261114-132022
-gsm8k: 100%|█████████████████████████████████████████████████████████████████████████████████| 10/10 \[00:09<00:00,  1.10it/s, acc=100.00%, truncated=0/10 (0.00%)]
+Run directory: /root/.sgl_eval/sgl_eval_gsm8k_20261114-132022
+gsm8k: 100%|█████████████████████████████████████████████████████████████████████████████████| 10/10 [00:09<00:00,  1.10it/s, acc=100.00%, truncated=0/10 (0.00%)]
 == gsm8k ==
 10 examples (single-shot)  |  9.1s  |  111 tok/s  |  1K tokens
 
-\* score                =  100.00%
-  stop\_rate            =  100.00%
-  truncated\_rate       =  0.00%
-  error\_rate           =  0.00%
-  avg\_input\_tokens     =  86.7 tokens
-  avg\_output\_tokens    =  101.1 tokens
-  avg\_thinking\_tokens  =  0.0 tokens
+* score                =  100.00%
+  stop_rate            =  100.00%
+  truncated_rate       =  0.00%
+  error_rate           =  0.00%
+  avg_input_tokens     =  86.7 tokens
+  avg_output_tokens    =  101.1 tokens
+  avg_thinking_tokens  =  0.0 tokens
 
-Metrics: /root/.sgl\_eval/sgl\_eval\_gsm8k\_20261114-132022/metrics.json
-Predictions: /root/.sgl\_eval/sgl\_eval\_gsm8k\_20261114-132022  (1 jsonl file(s))
+Metrics: /root/.sgl_eval/sgl_eval_gsm8k_20261114-132022/metrics.json
+Predictions: /root/.sgl_eval/sgl_eval_gsm8k_20261114-132022  (1 jsonl file(s))
 ```
 
 #### 性能测试
 
 ```Bash
-python -m sglang.benchmark.serving \\
-    --dataset-name generated-shared-prefix \\
-    --backend sglang \\
-    --host 127.0.0.1 \\
-    --port 6688 \\
-    --gsp-num-groups 1 \\
-    --gsp-prompts-per-group 64 \\
-    --gsp-system-prompt-len 115200 \\
-    --gsp-question-len 12800 \\
-    --gsp-output-len 1000 \\
-    --max-concurrency 16 \\
-    --num-prompts 64 \\
-    --warmup-requests 8 \\
-    --request-rate inf \\
+python -m sglang.benchmark.serving \
+    --dataset-name generated-shared-prefix \
+    --backend sglang \
+    --host 127.0.0.1 \
+    --port 6688 \
+    --gsp-num-groups 1 \
+    --gsp-prompts-per-group 64 \
+    --gsp-system-prompt-len 115200 \
+    --gsp-question-len 12800 \
+    --gsp-output-len 1000 \
+    --max-concurrency 16 \
+    --num-prompts 64 \
+    --warmup-requests 8 \
+    --request-rate inf \
     --seed 1
 ```
 
@@ -451,69 +447,69 @@ Max ITL (ms):                            27724.73
 #### 部署命令
 
 ```Bash
-MODEL\_PATH=/workspace/shared\_assets/OssSGLangMeetup/model/DeepSeek-V4-Flash-0731
+MODEL_PATH=/workspace/shared_assets/OssSGLangMeetup/model/DeepSeek-V4-Flash-0731
 
-source /usr/local/Ascend/ascend-toolkit/latest/set\_env.sh
-source /usr/local/Ascend/nnal/atb/set\_env.sh
-source /usr/local/Ascend/ascend-toolkit/latest/opp/vendors/customize/bin/set\_env.bash
-source /usr/local/Ascend/ascend-toolkit/latest/opp/vendors/custom\_transformer/bin/set\_env.bash
+source /usr/local/Ascend/ascend-toolkit/latest/set_env.sh
+source /usr/local/Ascend/nnal/atb/set_env.sh
+source /usr/local/Ascend/ascend-toolkit/latest/opp/vendors/customize/bin/set_env.bash
+source /usr/local/Ascend/ascend-toolkit/latest/opp/vendors/custom_transformer/bin/set_env.bash
 
-export ASCEND\_CUSTOM\_OPP\_PATH=/usr/local/Ascend/extra-ops/vendors/custom\_transformer/:$ASCEND\_CUSTOM\_OPP\_PATH
-export DEEPEP\_HCCL\_BUFFSIZE=1600
-export DEEPEP\_NORMAL\_COMBINE\_ENABLE\_LONG\_SEQ=1
-export DEEPEP\_NORMAL\_LONG\_SEQ\_PER\_ROUND\_TOKENS=2048
-export DEEPEP\_NORMAL\_LONG\_SEQ\_ROUND=16
-export FORCE\_DRAFT\_MODEL\_NON\_QUANT=1
-export INF\_NAN\_MODE\_FORCE\_DISABLE=1
-export LD\_LIBRARY\_PATH=/usr/local/Ascend/extra-ops/vendors/custom\_transformer/op\_api/lib:$LD\_LIBRARY\_PATH
-export PYTORCH\_NPU\_ALLOC\_CONF=expandable\_segments:True
-export SGLANG\_DEEPEP\_NUM\_MAX\_DISPATCH\_TOKENS\_PER\_RANK=16
-export SGLANG\_DSPARK\_A5\_EXTRA\_OPS\_SO=/usr/local/Ascend/extra-ops/vllm\_ascend\_C.cpython-312-x86\_64-linux-gnu.so
-export SGLANG\_DSPARK\_FAST\_KERNEL=0
-export SGLANG\_ENABLE\_OVERLAP\_PLAN\_STREAM=1
-export SGLANG\_ENABLE\_SPEC\_V2=1
-export SGLANG\_ENABLE\_WAR\_BARRIER=1
-export SGLANG\_FORCE\_COARSE\_WAR\_BARRIER=1
-export SGLANG\_NPU\_USE\_MULTI\_STREAM=1
-export SGLANG\_OPT\_BF16\_FP32\_GEMM\_ALGO=torch
-export SGLANG\_OPT\_DEEPGEMM\_HC\_PRENORM=False
-export SGLANG\_OPT\_FP8\_WO\_A\_GEMM=False
-export SGLANG\_OPT\_FUSE\_WQA\_WKV=0
-export SGLANG\_OPT\_USE\_FUSED\_HASH\_TOPK=False
-export SGLANG\_OPT\_USE\_OVERLAP\_STORE\_CACHE=False
-export SGLANG\_OPT\_USE\_TILELANG\_MHC\_POST=False
-export SGLANG\_OPT\_USE\_TILELANG\_MHC\_PRE=False
-export SGLANG\_SET\_CPU\_AFFINITY=1
-export STREAMS\_PER\_DEVICE=32
+export ASCEND_CUSTOM_OPP_PATH=/usr/local/Ascend/extra-ops/vendors/custom_transformer/:$ASCEND_CUSTOM_OPP_PATH
+export DEEPEP_HCCL_BUFFSIZE=1600
+export DEEPEP_NORMAL_COMBINE_ENABLE_LONG_SEQ=1
+export DEEPEP_NORMAL_LONG_SEQ_PER_ROUND_TOKENS=2048
+export DEEPEP_NORMAL_LONG_SEQ_ROUND=16
+export FORCE_DRAFT_MODEL_NON_QUANT=1
+export INF_NAN_MODE_FORCE_DISABLE=1
+export LD_LIBRARY_PATH=/usr/local/Ascend/extra-ops/vendors/custom_transformer/op_api/lib:$LD_LIBRARY_PATH
+export PYTORCH_NPU_ALLOC_CONF=expandable_segments:True
+export SGLANG_DEEPEP_NUM_MAX_DISPATCH_TOKENS_PER_RANK=16
+export SGLANG_DSPARK_A5_EXTRA_OPS_SO=/usr/local/Ascend/extra-ops/vllm_ascend_C.cpython-312-x86_64-linux-gnu.so
+export SGLANG_DSPARK_FAST_KERNEL=0
+export SGLANG_ENABLE_OVERLAP_PLAN_STREAM=1
+export SGLANG_ENABLE_SPEC_V2=1
+export SGLANG_ENABLE_WAR_BARRIER=1
+export SGLANG_FORCE_COARSE_WAR_BARRIER=1
+export SGLANG_NPU_USE_MULTI_STREAM=1
+export SGLANG_OPT_BF16_FP32_GEMM_ALGO=torch
+export SGLANG_OPT_DEEPGEMM_HC_PRENORM=False
+export SGLANG_OPT_FP8_WO_A_GEMM=False
+export SGLANG_OPT_FUSE_WQA_WKV=0
+export SGLANG_OPT_USE_FUSED_HASH_TOPK=False
+export SGLANG_OPT_USE_OVERLAP_STORE_CACHE=False
+export SGLANG_OPT_USE_TILELANG_MHC_POST=False
+export SGLANG_OPT_USE_TILELANG_MHC_PRE=False
+export SGLANG_SET_CPU_AFFINITY=1
+export STREAMS_PER_DEVICE=32
 
 # 主机侧抖动抑制（官方 batch checklist：always）
-echo performance | tee /sys/devices/system/cpu/cpu\*/cpufreq/scaling\_governor
+echo performance | tee /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor
 sysctl -w vm.swappiness=0
-sysctl -w kernel.numa\_balancing=0
-sysctl -w kernel.sched\_migration\_cost\_ns=50000
+sysctl -w kernel.numa_balancing=0
+sysctl -w kernel.sched_migration_cost_ns=50000
 
-python -m sglang.launch\_server \\
-    --model-path "${MODEL\_PATH}" \\
-    --page-size 128 \\
-    --tp-size 4 \\
-    --trust-remote-code \\
-    --device npu \\
-    --attention-backend dsv4 \\
-    --watchdog-timeout 9000 \\
-    --host 127.0.0.1 --port 6688 \\
-    --mem-fraction-static 0.72 \\
-    --max-running-requests 8 \\
-    --chunked-prefill-size 32768 \\
-    --max-prefill-tokens 32768 \\
-    --cuda-graph-bs-decode 1 2 4 6 8 \\
-    --enable-dp-lm-head \\
-    --enable-dp-attention --dp-size 4 \\
-    --moe-a2a-backend deepep \\
-    --deepep-mode auto \\
-    --reasoning-parser deepseek-v4 \\
-    --speculative-algorithm DSPARK \\
-    --speculative-draft-attention-backend ascend \\
-    --speculative-num-draft-tokens 7 \\
+python -m sglang.launch_server \
+    --model-path "${MODEL_PATH}" \
+    --page-size 128 \
+    --tp-size 4 \
+    --trust-remote-code \
+    --device npu \
+    --attention-backend dsv4 \
+    --watchdog-timeout 9000 \
+    --host 127.0.0.1 --port 6688 \
+    --mem-fraction-static 0.72 \
+    --max-running-requests 8 \
+    --chunked-prefill-size 32768 \
+    --max-prefill-tokens 32768 \
+    --cuda-graph-bs-decode 1 2 4 6 8 \
+    --enable-dp-lm-head \
+    --enable-dp-attention --dp-size 4 \
+    --moe-a2a-backend deepep \
+    --deepep-mode auto \
+    --reasoning-parser deepseek-v4 \
+    --speculative-algorithm DSPARK \
+    --speculative-draft-attention-backend ascend \
+    --speculative-num-draft-tokens 7 \
     --speculative-dspark-block-size 6
 ```
 
@@ -521,49 +517,49 @@ python -m sglang.launch\_server \\
 
 ```Bash
 pip install sgl-eval
-sgl-eval run gsm8k \\
- --model /workspace/shared\_assets/OssSGLangMeetup/model/DeepSeek-V4-Flash-0731 \\
- --base-url http://127.0.0.1:6688/v1 \\
+sgl-eval run gsm8k \
+ --model /workspace/shared_assets/OssSGLangMeetup/model/DeepSeek-V4-Flash-0731 \
+ --base-url http://127.0.0.1:6688/v1 \
  --num-examples 10 --max-tokens 2048
 ```
 
 运行结果
 
 ```Plain Text
-Run directory: /root/.sgl\_eval/sgl\_eval\_gsm8k\_20261114-132308
-gsm8k: 100%|█████████████████████████████████████████████████████████████████████████████████| 10/10 \[00:20<00:00,  2.04s/it, acc=100.00%, truncated=0/10 (0.00%)]
+Run directory: /root/.sgl_eval/sgl_eval_gsm8k_20261114-132308
+gsm8k: 100%|█████████████████████████████████████████████████████████████████████████████████| 10/10 [00:20<00:00,  2.04s/it, acc=100.00%, truncated=0/10 (0.00%)]
 == gsm8k ==
 10 examples (single-shot)  |  20.4s  |  50 tok/s  |  1K tokens
 
-\* score                =  100.00%
-  stop\_rate            =  100.00%
-  truncated\_rate       =  0.00%
-  error\_rate           =  0.00%
-  avg\_input\_tokens     =  86.7 tokens
-  avg\_output\_tokens    =  102.0 tokens
-  avg\_thinking\_tokens  =  0.0 tokens
+* score                =  100.00%
+  stop_rate            =  100.00%
+  truncated_rate       =  0.00%
+  error_rate           =  0.00%
+  avg_input_tokens     =  86.7 tokens
+  avg_output_tokens    =  102.0 tokens
+  avg_thinking_tokens  =  0.0 tokens
 
-Metrics: /root/.sgl\_eval/sgl\_eval\_gsm8k\_20261114-132308/metrics.json
-Predictions: /root/.sgl\_eval/sgl\_eval\_gsm8k\_20261114-132308  (1 jsonl file(s))
+Metrics: /root/.sgl_eval/sgl_eval_gsm8k_20261114-132308/metrics.json
+Predictions: /root/.sgl_eval/sgl_eval_gsm8k_20261114-132308  (1 jsonl file(s))
 ```
 
 #### 性能测试
 
 ```Bash
-python -m sglang.benchmark.serving \\
-    --dataset-name generated-shared-prefix \\
-    --backend sglang \\
-    --host 127.0.0.1 \\
-    --port 6688 \\
-    --gsp-num-groups 1 \\
-    --gsp-prompts-per-group 32 \\
-    --gsp-system-prompt-len 115200 \\
-    --gsp-question-len 12800 \\
-    --gsp-output-len 1000 \\
-    --max-concurrency 8 \\
-    --num-prompts 32 \\
-    --warmup-requests 8 \\
-    --request-rate inf \\
+python -m sglang.benchmark.serving \
+    --dataset-name generated-shared-prefix \
+    --backend sglang \
+    --host 127.0.0.1 \
+    --port 6688 \
+    --gsp-num-groups 1 \
+    --gsp-prompts-per-group 32 \
+    --gsp-system-prompt-len 115200 \
+    --gsp-question-len 12800 \
+    --gsp-output-len 1000 \
+    --max-concurrency 8 \
+    --num-prompts 32 \
+    --warmup-requests 8 \
+    --request-rate inf \
     --seed 1
 ```
 
@@ -621,12 +617,12 @@ Max ITL (ms):                            8299.24
 |参数|TPOT50 配置|TPOT20 配置|原因|
 |-|-|-|-|
 |`--max-running-requests`|16|**8**|dp4 后每 rank 2 并发，decode batch 减半，单步时间显著下降|
-|`SGLANG\_DEEPEP\_NUM\_MAX\_DISPATCH\_TOKENS\_PER\_RANK`|32|**16**|官方公式：2 × 7 = 14，16 留最小余量；过大时每步 padding 抬高 TPOT|
+|`SGLANG_DEEPEP_NUM_MAX_DISPATCH_TOKENS_PER_RANK`|32|**16**|官方公式：2 × 7 = 14，16 留最小余量；过大时每步 padding 抬高 TPOT|
 |`--speculative-num-draft-tokens`|6|**7**|对齐官方 V4-Flash 8P 值，单步多验证 1 个 token，摊薄 TPOT|
 |`--speculative-dspark-block-size`|5|**6**|与 draft tokens 配套（block + 1 = draft tokens）|
-|`SGLANG\_SCHEDULER\_SKIP\_ALL\_GATHER`|未设|**保持不设/0**|实测本镜像开启后 DSPARK verify 报 `DP CUDA graph replay requires raw per-rank request counts`，不可用|
+|`SGLANG_SCHEDULER_SKIP_ALL_GATHER`|未设|**保持不设/0**|实测本镜像开启后 DSPARK verify 报 `DP CUDA graph replay requires raw per-rank request counts`，不可用|
 
-保持不变的项：`--chunked-prefill-size 32768`、`--max-prefill-tokens 32768`、`--mem-fraction-static 0.72`、`--cuda-graph-bs-decode 1 2 4 6 8`、radix cache 保持开启（**不要加回 \*\*\*\*`--disable-radix-cache`**）。
+保持不变的项：`--chunked-prefill-size 32768`、`--max-prefill-tokens 32768`、`--mem-fraction-static 0.72`、`--cuda-graph-bs-decode 1 2 4 6 8`、radix cache 保持开启（**不要加回** `--disable-radix-cache`）。
 
 # Qwen3.8-27B
 
@@ -659,71 +655,71 @@ Max ITL (ms):                            8299.24
 ```Bash
 # ============================================================
 # Before running, update the following variable:
-#   MODEL\_PATH: path to the model weights directory
+#   MODEL_PATH: path to the model weights directory
 # ============================================================
 
 # high performance cpu
-echo performance | tee /sys/devices/system/cpu/cpu\*/cpufreq/scaling\_governor
+echo performance | tee /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor
 sysctl -w vm.swappiness=0
-sysctl -w kernel.numa\_balancing=0
-sysctl -w kernel.sched\_migration\_cost\_ns=50000
+sysctl -w kernel.numa_balancing=0
+sysctl -w kernel.sched_migration_cost_ns=50000
 # bind cpu
-export SGLANG\_SET\_CPU\_AFFINITY=1
+export SGLANG_SET_CPU_AFFINITY=1
 
-unset https\_proxy
-unset http\_proxy
-unset HTTPS\_PROXY
-unset HTTP\_PROXY
+unset https_proxy
+unset http_proxy
+unset HTTPS_PROXY
+unset HTTP_PROXY
 # cann
-source /usr/local/Ascend/ascend-toolkit/set\_env.sh
-source /usr/local/Ascend/nnal/atb/set\_env.sh
+source /usr/local/Ascend/ascend-toolkit/set_env.sh
+source /usr/local/Ascend/nnal/atb/set_env.sh
 
-export ASCEND\_USE\_FIA=1
-export STREAMS\_PER\_DEVICE=32
-export HCCL\_BUFFSIZE=500
-export HCCL\_OP\_EXPANSION\_MODE=AIV
-export HCCL\_SOCKET\_IFNAME=lo
-export GLOO\_SOCKET\_IFNAME=lo
-export SGLANG\_ENABLE\_SPEC\_V2=1
-export SGLANG\_ENABLE\_OVERLAP\_PLAN\_STREAM=1
+export ASCEND_USE_FIA=1
+export STREAMS_PER_DEVICE=32
+export HCCL_BUFFSIZE=500
+export HCCL_OP_EXPANSION_MODE=AIV
+export HCCL_SOCKET_IFNAME=lo
+export GLOO_SOCKET_IFNAME=lo
+export SGLANG_ENABLE_SPEC_V2=1
+export SGLANG_ENABLE_OVERLAP_PLAN_STREAM=1
 
-MODEL\_PATH=/workspace/shared\_assets/OssSGLangMeetup/model/Qwen3.8-27B
+MODEL_PATH=/workspace/shared_assets/OssSGLangMeetup/model/Qwen3.8-27B
 
-sglang serve \\
-    --model-path ${MODEL\_PATH} \\
-    --attention-backend ascend --device npu \\
-    --chunked-prefill-size -1 --max-prefill-tokens 16384 \\
-    --trust-remote-code \\
-    --host 127.0.0.1 --port 6688 \\
-    --mem-fraction-static 0.85 \\
-    --max-running-requests 64 \\
-    --dtype bfloat16 --mamba-ssm-dtype bfloat16 \\
-    --enable-multimodal --mm-attention-backend ascend\_attn \\
-    --speculative-algorithm NEXTN --speculative-num-steps 3 --speculative-eagle-topk 1 --speculative-num-draft-tokens 4 \\
-    --dp-size 1 --enable-dp-attention --enable-dp-lm-head \\
+sglang serve \
+    --model-path ${MODEL_PATH} \
+    --attention-backend ascend --device npu \
+    --chunked-prefill-size -1 --max-prefill-tokens 16384 \
+    --trust-remote-code \
+    --host 127.0.0.1 --port 6688 \
+    --mem-fraction-static 0.85 \
+    --max-running-requests 64 \
+    --dtype bfloat16 --mamba-ssm-dtype bfloat16 \
+    --enable-multimodal --mm-attention-backend ascend_attn \
+    --speculative-algorithm NEXTN --speculative-num-steps 3 --speculative-eagle-topk 1 --speculative-num-draft-tokens 4 \
+    --dp-size 1 --enable-dp-attention --enable-dp-lm-head \
     --cuda-graph-bs-decode 8 12 16 20 24 32
 ```
 
 ### 对话测试
 
 ```C++
-curl http://127.0.0.1:6688/v1/chat/completions \\
-    -H "Content-Type: application/json" \\
+curl http://127.0.0.1:6688/v1/chat/completions \
+    -H "Content-Type: application/json" \
     -d '{
         "model": "deepseek-v4-flash",
-        "messages": \[{"role": "user", "content": "简单讲述一下华为昇腾950PR这个算力?"}]
+        "messages": [{"role": "user", "content": "简单讲述一下华为昇腾950PR这个算力?"}]
     }'
 ```
 
 ### 精度测试
 
 ```Plain Text
-evalscope eval \\
- --model /workspace/shared\_assets/OssSGLangMeetup/model/Qwen3.8-27B \\
- --api-url http://localhost:6688/v1 \\
- --api-key EMPTY \\
- --eval-type openai\_api \\
- --datasets gsm8k \\
+evalscope eval \
+ --model /workspace/shared_assets/OssSGLangMeetup/model/Qwen3.8-27B \
+ --api-url http://localhost:6688/v1 \
+ --api-key EMPTY \
+ --eval-type openai_api \
+ --datasets gsm8k \
  --limit 200
 ```
 
@@ -737,8 +733,8 @@ gsm8k report table:
 │ Qwen3.8-27B │ GSM8K     │ Accuracy ↑ │ main     │   200 │       197 │ 98.5%   │
 └─────────────┴───────────┴────────────┴──────────┴───────┴───────────┴─────────┘ 
 
-2026-11-17 23:21:06 - evalscope - INFO: Skipping report analysis (`analysis\_report=False`).                                                                      
-2026-11-17 23:21:06 - evalscope - INFO: Dump report to: ./outputs/20261117\_231350/reports/Qwen3.8-27B/gsm8k.json                                                 
+2026-11-17 23:21:06 - evalscope - INFO: Skipping report analysis (`analysis_report=False`).                                                                      
+2026-11-17 23:21:06 - evalscope - INFO: Dump report to: ./outputs/20261117_231350/reports/Qwen3.8-27B/gsm8k.json                                                 
 
 2026-11-17 23:21:06 - evalscope - INFO:                                                                                                                          
 gsm8k perf table:
@@ -747,8 +743,8 @@ Model        Dataset      Num  Avg Lat    Avg TTFT    Avg TPOT    Avg Thpt      
 Qwen3.8-27B  GSM8K        200  11.549 s   —           —           53.37 tok/s       729        616
 
 2026-11-17 23:21:06 - evalscope - INFO: Benchmark gsm8k evaluation finished.                                                                                     
-2026-11-17 23:21:06 - evalscope - INFO: Running\[eval] 100%| 1/1 \[Elapsed: 07:15 < Remaining: 00:00, 435.97s/benchmark]                                           
-Running\[eval]: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 \[07:15<00:00, 435.97s/benchmark]
+2026-11-17 23:21:06 - evalscope - INFO: Running[eval] 100%| 1/1 [Elapsed: 07:15 < Remaining: 00:00, 435.97s/benchmark]                                           
+Running[eval]: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [07:15<00:00, 435.97s/benchmark]
 2026-11-17 23:21:06 - evalscope - INFO: Overall report table: 
 ┌─────────────┬───────────┬────────────┬──────────┬───────┬───────────┬─────────┐
 │ Model       │ Dataset   │ Metric     │ Subset   │   Num │   Correct │ Score   │
@@ -761,9 +757,9 @@ Model        Dataset      Num  Avg Lat    Avg TTFT    Avg TPOT    Avg Thpt      
 -----------  ---------  -----  ---------  ----------  ----------  -----------  --------  ---------
 Qwen3.8-27B  GSM8K        200  11.549 s   —           —           53.37 tok/s       729        616 
 
-2026-11-17 23:21:07 - evalscope - INFO: HTML report generated: /workspace/outputs/20261117\_231350/reports/report.html
-2026-11-17 23:21:07 - evalscope - INFO: Finished evaluation for Qwen3.8-27B on \['gsm8k']
-2026-11-17 23:21:07 - evalscope - INFO: Output directory: ./outputs/20261117\_231350
+2026-11-17 23:21:07 - evalscope - INFO: HTML report generated: /workspace/outputs/20261117_231350/reports/report.html
+2026-11-17 23:21:07 - evalscope - INFO: Finished evaluation for Qwen3.8-27B on ['gsm8k']
+2026-11-17 23:21:07 - evalscope - INFO: Output directory: ./outputs/20261117_231350
 ```
 
 ## TPOT<=50ms
@@ -773,74 +769,74 @@ Qwen3.8-27B  GSM8K        200  11.549 s   —           —           53.37 tok/
 ```Bash
 # ============================================================
 # Before running, update the following variables:
-#   MODEL\_PATH: path to the model weights directory
+#   MODEL_PATH: path to the model weights directory
 # ============================================================
 
-MODEL\_PATH=/workspace/shared\_assets/OssSGLangMeetup/model/Qwen3.8-27B
-echo performance | tee /sys/devices/system/cpu/cpu\*/cpufreq/scaling\_governor
+MODEL_PATH=/workspace/shared_assets/OssSGLangMeetup/model/Qwen3.8-27B
+echo performance | tee /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor
 sysctl -w vm.swappiness=0
-sysctl -w kernel.numa\_balancing=0
-sysctl -w kernel.sched\_migration\_cost\_ns=50000
+sysctl -w kernel.numa_balancing=0
+sysctl -w kernel.sched_migration_cost_ns=50000
 
-unset https\_proxy
-unset http\_proxy
-unset HTTPS\_PROXY
-unset HTTP\_PROXY
-unset ASCEND\_LAUNCH\_BLOCKING
+unset https_proxy
+unset http_proxy
+unset HTTPS_PROXY
+unset HTTP_PROXY
+unset ASCEND_LAUNCH_BLOCKING
 
-source /usr/local/Ascend/ascend-toolkit/set\_env.sh
-source /usr/local/Ascend/nnal/atb/set\_env.sh
+source /usr/local/Ascend/ascend-toolkit/set_env.sh
+source /usr/local/Ascend/nnal/atb/set_env.sh
 
-export ASCEND\_USE\_FIA=1
-export GDN\_ATTN\_BACKEND\_TRITON=1
-export GLOO\_SOCKET\_IFNAME=lo
-export HCCL\_OP\_EXPANSION\_MODE=AIV
-export HCCL\_SOCKET\_IFNAME=lo
-export PYTORCH\_NPU\_ALLOC\_CONF=expandable\_segments:True
-export SGLANG\_ENABLE\_OVERLAP\_PLAN\_STREAM=1
-export SGLANG\_ENABLE\_SPEC\_V2=1
-export SGLANG\_SET\_CPU\_AFFINITY=1
-export STREAMS\_PER\_DEVICE=32
+export ASCEND_USE_FIA=1
+export GDN_ATTN_BACKEND_TRITON=1
+export GLOO_SOCKET_IFNAME=lo
+export HCCL_OP_EXPANSION_MODE=AIV
+export HCCL_SOCKET_IFNAME=lo
+export PYTORCH_NPU_ALLOC_CONF=expandable_segments:True
+export SGLANG_ENABLE_OVERLAP_PLAN_STREAM=1
+export SGLANG_ENABLE_SPEC_V2=1
+export SGLANG_SET_CPU_AFFINITY=1
+export STREAMS_PER_DEVICE=32
 
-python3 -m sglang.launch\_server \\
-    --model-path $MODEL\_PATH \\
-    --host 127.0.0.1 --port 6688 \\
-    --nnodes 1 \\
-    --attention-backend ascend \\
-    --device npu \\
-    --chunked-prefill-size 32768 \\
-    --max-prefill-tokens 32768 \\
-    --mamba-radix-cache-strategy extra\_buffer \\
-    --trust-remote-code \\
-    --max-running-requests 20 \\
-    --max-mamba-cache-size 160 \\
-    --mem-fraction-static 0.82 \\
-    --cuda-graph-bs-decode 1 2 5 10 15 17 19 20 \\
-    --dtype bfloat16 \\
-    --mamba-ssm-dtype bfloat16 \\
-    --speculative-algorithm NEXTN \\
-    --speculative-num-steps 3 \\
-    --speculative-eagle-topk 1 \\
-    --speculative-num-draft-tokens 4 \\
-    --reasoning-parser qwen3 \\
-    --tool-call-parser qwen3\_coder
+python3 -m sglang.launch_server \
+    --model-path $MODEL_PATH \
+    --host 127.0.0.1 --port 6688 \
+    --nnodes 1 \
+    --attention-backend ascend \
+    --device npu \
+    --chunked-prefill-size 32768 \
+    --max-prefill-tokens 32768 \
+    --mamba-radix-cache-strategy extra_buffer \
+    --trust-remote-code \
+    --max-running-requests 20 \
+    --max-mamba-cache-size 160 \
+    --mem-fraction-static 0.82 \
+    --cuda-graph-bs-decode 1 2 5 10 15 17 19 20 \
+    --dtype bfloat16 \
+    --mamba-ssm-dtype bfloat16 \
+    --speculative-algorithm NEXTN \
+    --speculative-num-steps 3 \
+    --speculative-eagle-topk 1 \
+    --speculative-num-draft-tokens 4 \
+    --reasoning-parser qwen3 \
+    --tool-call-parser qwen3_coder
 ```
 
 ### 性能测试
 
 ```Bash
-python3 -m sglang.benchmark.serving \\
-    --dataset-name generated-shared-prefix \\
-    --backend sglang \\
-    --host 127.0.0.1 \\
-    --port 6688 \\
-    --gsp-num-groups 1 \\
-    --gsp-prompts-per-group 20 \\
-    --gsp-system-prompt-len 57600 \\
-    --gsp-question-len 6400 \\
-    --gsp-output-len 1000 \\
-    --max-concurrency 20 \\
-    --num-prompts 20 \\
+python3 -m sglang.benchmark.serving \
+    --dataset-name generated-shared-prefix \
+    --backend sglang \
+    --host 127.0.0.1 \
+    --port 6688 \
+    --gsp-num-groups 1 \
+    --gsp-prompts-per-group 20 \
+    --gsp-system-prompt-len 57600 \
+    --gsp-question-len 6400 \
+    --gsp-output-len 1000 \
+    --max-concurrency 20 \
+    --num-prompts 20 \
     --request-rate inf
 ```
 
@@ -900,79 +896,79 @@ Max ITL (ms):                            1400.94
 ```Bash
 # ============================================================
 # Before running, update the following variable:
-#   MODEL\_PATH: path to the model weights directory
+#   MODEL_PATH: path to the model weights directory
 # ============================================================
 
 # high performance cpu
-echo performance | tee /sys/devices/system/cpu/cpu\*/cpufreq/scaling\_governor
+echo performance | tee /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor
 sysctl -w vm.swappiness=0
-sysctl -w kernel.numa\_balancing=0
-sysctl -w kernel.sched\_migration\_cost\_ns=50000
+sysctl -w kernel.numa_balancing=0
+sysctl -w kernel.sched_migration_cost_ns=50000
 
-export SGLANG\_SET\_CPU\_AFFINITY=1
+export SGLANG_SET_CPU_AFFINITY=1
 
-unset https\_proxy
-unset http\_proxy
-unset HTTPS\_PROXY
-unset HTTP\_PROXY
-unset ASCEND\_LAUNCH\_BLOCKING
+unset https_proxy
+unset http_proxy
+unset HTTPS_PROXY
+unset HTTP_PROXY
+unset ASCEND_LAUNCH_BLOCKING
 
-source /usr/local/Ascend/ascend-toolkit/set\_env.sh
-source /usr/local/Ascend/nnal/atb/set\_env.sh
+source /usr/local/Ascend/ascend-toolkit/set_env.sh
+source /usr/local/Ascend/nnal/atb/set_env.sh
 
-export ASCEND\_USE\_FIA=1
-export GDN\_ATTN\_BACKEND\_TRITON=1
-export STREAMS\_PER\_DEVICE=32
-export HCCL\_BUFFSIZE=500
-export HCCL\_OP\_EXPANSION\_MODE=AIV
-export HCCL\_SOCKET\_IFNAME=lo
-export GLOO\_SOCKET\_IFNAME=lo
-export PYTORCH\_NPU\_ALLOC\_CONF=expandable\_segments:True
-export SGLANG\_ENABLE\_SPEC\_V2=1
-export SGLANG\_ENABLE\_OVERLAP\_PLAN\_STREAM=1
-export SGLANG\_PREFILL\_DELAYER\_MAX\_DELAY\_PASSES=20
-export SGLANG\_SCHEDULER\_DECREASE\_PREFILL\_IDLE=1
+export ASCEND_USE_FIA=1
+export GDN_ATTN_BACKEND_TRITON=1
+export STREAMS_PER_DEVICE=32
+export HCCL_BUFFSIZE=500
+export HCCL_OP_EXPANSION_MODE=AIV
+export HCCL_SOCKET_IFNAME=lo
+export GLOO_SOCKET_IFNAME=lo
+export PYTORCH_NPU_ALLOC_CONF=expandable_segments:True
+export SGLANG_ENABLE_SPEC_V2=1
+export SGLANG_ENABLE_OVERLAP_PLAN_STREAM=1
+export SGLANG_PREFILL_DELAYER_MAX_DELAY_PASSES=20
+export SGLANG_SCHEDULER_DECREASE_PREFILL_IDLE=1
 
-MODEL\_PATH=/workspace/shared\_assets/OssSGLangMeetup/model/Qwen3.8-27B-w8a8
+MODEL_PATH=/workspace/shared_assets/OssSGLangMeetup/model/Qwen3.8-27B-w8a8
 
-sglang serve \\
-    --model-path ${MODEL\_PATH} \\
-    --attention-backend ascend --device npu \\
-    --tp-size 1 \\
-    --chunked-prefill-size 32768 --max-prefill-tokens 32768 \\
-    --trust-remote-code \\
-    --host 127.0.0.1 --port 6688 \\
-    --mem-fraction-static 0.8 \\
-    --max-running-requests 20 \\
-    --max-mamba-cache-size 160 \\
-    --mamba-radix-cache-strategy extra\_buffer \\
-    --dtype bfloat16 --mamba-ssm-dtype bfloat16 \\
-    --enable-multimodal --mm-attention-backend ascend\_attn \\
-    --speculative-algorithm NEXTN --speculative-num-steps 3 --speculative-eagle-topk 1 --speculative-num-draft-tokens 4 \\
-    --cuda-graph-bs-decode 1 2 5 10 15 17 19 20 \\
+sglang serve \
+    --model-path ${MODEL_PATH} \
+    --attention-backend ascend --device npu \
+    --tp-size 1 \
+    --chunked-prefill-size 32768 --max-prefill-tokens 32768 \
+    --trust-remote-code \
+    --host 127.0.0.1 --port 6688 \
+    --mem-fraction-static 0.8 \
+    --max-running-requests 20 \
+    --max-mamba-cache-size 160 \
+    --mamba-radix-cache-strategy extra_buffer \
+    --dtype bfloat16 --mamba-ssm-dtype bfloat16 \
+    --enable-multimodal --mm-attention-backend ascend_attn \
+    --speculative-algorithm NEXTN --speculative-num-steps 3 --speculative-eagle-topk 1 --speculative-num-draft-tokens 4 \
+    --cuda-graph-bs-decode 1 2 5 10 15 17 19 20 \
     --quantization modelslim
 ```
 
 ### 对话测试
 
 ```C++
-curl http://127.0.0.1:6688/v1/chat/completions \\
-    -H "Content-Type: application/json" \\
+curl http://127.0.0.1:6688/v1/chat/completions \
+    -H "Content-Type: application/json" \
     -d '{
         "model": "deepseek-v4-flash",
-        "messages": \[{"role": "user", "content": "简单讲述一下华为昇腾950PR这个算力?"}]
+        "messages": [{"role": "user", "content": "简单讲述一下华为昇腾950PR这个算力?"}]
     }'
 ```
 
 ### 精度测试
 
 ```Plain Text
-evalscope eval \\
- --model /workspace/shared\_assets/OssSGLangMeetup/model/Qwen3.8-27B-w8a8 \\
- --api-url http://localhost:6688/v1 \\
- --api-key EMPTY \\
- --eval-type openai\_api \\
- --datasets gsm8k \\
+evalscope eval \
+ --model /workspace/shared_assets/OssSGLangMeetup/model/Qwen3.8-27B-w8a8 \
+ --api-url http://localhost:6688/v1 \
+ --api-key EMPTY \
+ --eval-type openai_api \
+ --datasets gsm8k \
  --limit 200
 ```
 
@@ -986,8 +982,8 @@ gsm8k report table:
 │ Qwen3.8-27B-w8a8 │ GSM8K     │ Accuracy ↑ │ main     │   200 │       196 │ 98%     │
 └──────────────────┴───────────┴────────────┴──────────┴───────┴───────────┴─────────┘ 
 
-2026-11-18 00:58:54 - evalscope - INFO: Skipping report analysis (`analysis\_report=False`).                                                                      
-2026-11-18 00:58:54 - evalscope - INFO: Dump report to: ./outputs/20261118\_005025/reports/Qwen3.8-27B-w8a8/gsm8k.json                                            
+2026-11-18 00:58:54 - evalscope - INFO: Skipping report analysis (`analysis_report=False`).                                                                      
+2026-11-18 00:58:54 - evalscope - INFO: Dump report to: ./outputs/20261118_005025/reports/Qwen3.8-27B-w8a8/gsm8k.json                                            
 
 2026-11-18 00:58:54 - evalscope - INFO:                                                                                                                          
 gsm8k perf table:
@@ -996,8 +992,8 @@ Model             Dataset      Num  Avg Lat    Avg TTFT    Avg TPOT    Avg Thpt 
 Qwen3.8-27B-w8a8  GSM8K        200  15.21 s    —           —           37.15 tok/s       729        565
 
 2026-11-18 00:58:54 - evalscope - INFO: Benchmark gsm8k evaluation finished.                                                                                     
-2026-11-18 00:58:54 - evalscope - INFO: Running\[eval] 100%| 1/1 \[Elapsed: 08:28 < Remaining: 00:00, 508.43s/benchmark]                                           
-Running\[eval]: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 \[08:28<00:00, 508.43s/benchmark]
+2026-11-18 00:58:54 - evalscope - INFO: Running[eval] 100%| 1/1 [Elapsed: 08:28 < Remaining: 00:00, 508.43s/benchmark]                                           
+Running[eval]: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [08:28<00:00, 508.43s/benchmark]
 2026-11-18 00:58:54 - evalscope - INFO: Overall report table: 
 ┌──────────────────┬───────────┬────────────┬──────────┬───────┬───────────┬─────────┐
 │ Model            │ Dataset   │ Metric     │ Subset   │   Num │   Correct │ Score   │
@@ -1010,74 +1006,74 @@ Model             Dataset      Num  Avg Lat    Avg TTFT    Avg TPOT    Avg Thpt 
 ----------------  ---------  -----  ---------  ----------  ----------  -----------  --------  ---------
 Qwen3.8-27B-w8a8  GSM8K        200  15.21 s    —           —           37.15 tok/s       729        565 
 
-2026-11-18 00:58:54 - evalscope - INFO: HTML report generated: /workspace/work\_dir/outputs/20261118\_005025/reports/report.html
-2026-11-18 00:58:55 - evalscope - INFO: Finished evaluation for Qwen3.8-27B-w8a8 on \['gsm8k']
-2026-11-18 00:58:55 - evalscope - INFO: Output directory: ./outputs/20261118\_005025
+2026-11-18 00:58:54 - evalscope - INFO: HTML report generated: /workspace/work_dir/outputs/20261118_005025/reports/report.html
+2026-11-18 00:58:55 - evalscope - INFO: Finished evaluation for Qwen3.8-27B-w8a8 on ['gsm8k']
+2026-11-18 00:58:55 - evalscope - INFO: Output directory: ./outputs/20261118_005025
 ```
 
-## W8A8\_TPOT<=50ms
+## W8A8_TPOT<=50ms
 
 ### 部署命令
 
 ```Bash
-echo performance | tee /sys/devices/system/cpu/cpu\*/cpufreq/scaling\_governor
+echo performance | tee /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor
 sysctl -w vm.swappiness=0
-sysctl -w kernel.numa\_balancing=0
-sysctl -w kernel.sched\_migration\_cost\_ns=50000
+sysctl -w kernel.numa_balancing=0
+sysctl -w kernel.sched_migration_cost_ns=50000
 
-export SGLANG\_SET\_CPU\_AFFINITY=1
+export SGLANG_SET_CPU_AFFINITY=1
 
-unset https\_proxy http\_proxy HTTPS\_PROXY HTTP\_PROXY ASCEND\_LAUNCH\_BLOCKING
+unset https_proxy http_proxy HTTPS_PROXY HTTP_PROXY ASCEND_LAUNCH_BLOCKING
 
-source /usr/local/Ascend/ascend-toolkit/set\_env.sh
-source /usr/local/Ascend/nnal/atb/set\_env.sh
+source /usr/local/Ascend/ascend-toolkit/set_env.sh
+source /usr/local/Ascend/nnal/atb/set_env.sh
 
-export ASCEND\_USE\_FIA=1
-export GDN\_ATTN\_BACKEND\_TRITON=1
-export STREAMS\_PER\_DEVICE=32
-export HCCL\_BUFFSIZE=500
-export HCCL\_OP\_EXPANSION\_MODE=AIV
-export HCCL\_SOCKET\_IFNAME=lo
-export GLOO\_SOCKET\_IFNAME=lo
-export PYTORCH\_NPU\_ALLOC\_CONF=expandable\_segments:True
+export ASCEND_USE_FIA=1
+export GDN_ATTN_BACKEND_TRITON=1
+export STREAMS_PER_DEVICE=32
+export HCCL_BUFFSIZE=500
+export HCCL_OP_EXPANSION_MODE=AIV
+export HCCL_SOCKET_IFNAME=lo
+export GLOO_SOCKET_IFNAME=lo
+export PYTORCH_NPU_ALLOC_CONF=expandable_segments:True
 
-MODEL\_PATH=/workspace/shared\_assets/OssSGLangMeetup/model/Qwen3.8-27B-w8a8
+MODEL_PATH=/workspace/shared_assets/OssSGLangMeetup/model/Qwen3.8-27B-w8a8
 
-sglang serve \\
-    --model-path ${MODEL\_PATH} \\
-    --attention-backend ascend --device npu \\
-    --tp-size 1 \\
-    --chunked-prefill-size 8192 --max-prefill-tokens 16384 \\
-    --trust-remote-code \\
-    --host 127.0.0.1 --port 6688 \\
-    --mem-fraction-static 0.82 \\
-    --max-running-requests 16 \\
-    --max-mamba-cache-size 160 \\
-    --mamba-radix-cache-strategy extra\_buffer \\
-    --enable-prefill-delayer \\
-    --prefill-delayer-max-delay-passes 50 \\
-    --dtype bfloat16 --mamba-ssm-dtype bfloat16 \\
-    --enable-multimodal --mm-attention-backend ascend\_attn \\
-    --cuda-graph-bs-decode 1 2 4 6 8 10 12 14 16 \\
-    --cuda-graph-max-bs-decode 16 \\
+sglang serve \
+    --model-path ${MODEL_PATH} \
+    --attention-backend ascend --device npu \
+    --tp-size 1 \
+    --chunked-prefill-size 8192 --max-prefill-tokens 16384 \
+    --trust-remote-code \
+    --host 127.0.0.1 --port 6688 \
+    --mem-fraction-static 0.82 \
+    --max-running-requests 16 \
+    --max-mamba-cache-size 160 \
+    --mamba-radix-cache-strategy extra_buffer \
+    --enable-prefill-delayer \
+    --prefill-delayer-max-delay-passes 50 \
+    --dtype bfloat16 --mamba-ssm-dtype bfloat16 \
+    --enable-multimodal --mm-attention-backend ascend_attn \
+    --cuda-graph-bs-decode 1 2 4 6 8 10 12 14 16 \
+    --cuda-graph-max-bs-decode 16 \
     --quantization modelslim
 ```
 
 ### 性能测试
 
 ```Bash
-python3 -m sglang.benchmark.serving \\
-    --dataset-name generated-shared-prefix \\
-    --backend sglang \\
-    --host 127.0.0.1 \\
-    --port 6688 \\
-    --gsp-num-groups 1 \\
-    --gsp-prompts-per-group 20 \\
-    --gsp-system-prompt-len 57600 \\
-    --gsp-question-len 6400 \\
-    --gsp-output-len 1000 \\
-    --max-concurrency 20 \\
-    --num-prompts 20 \\
+python3 -m sglang.benchmark.serving \
+    --dataset-name generated-shared-prefix \
+    --backend sglang \
+    --host 127.0.0.1 \
+    --port 6688 \
+    --gsp-num-groups 1 \
+    --gsp-prompts-per-group 20 \
+    --gsp-system-prompt-len 57600 \
+    --gsp-question-len 6400 \
+    --gsp-output-len 1000 \
+    --max-concurrency 20 \
+    --num-prompts 20 \
     --request-rate inf
 ```
 
