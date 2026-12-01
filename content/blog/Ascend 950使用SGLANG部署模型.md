@@ -251,7 +251,7 @@ python -m sglang.launch_server \
 curl http://127.0.0.1:6688/v1/chat/completions \
     -H "Content-Type: application/json" \
     -d '{
-        "model": "deepseek-v4-flash",
+        "model": "/workspace/shared_assets/OssSGLangMeetup/model/DeepSeek-V4-Flash-0731",
         "messages": [{"role": "user", "content": "简单讲述一下华为昇腾950PR这个算力?"}]
     }'
 ```
@@ -705,7 +705,7 @@ sglang serve \
 curl http://127.0.0.1:6688/v1/chat/completions \
     -H "Content-Type: application/json" \
     -d '{
-        "model": "deepseek-v4-flash",
+        "model": "/workspace/shared_assets/OssSGLangMeetup/model/Qwen3.8-27B“,
         "messages": [{"role": "user", "content": "简单讲述一下华为昇腾950PR这个算力?"}]
     }'
 ```
@@ -954,7 +954,7 @@ sglang serve \
 curl http://127.0.0.1:6688/v1/chat/completions \
     -H "Content-Type: application/json" \
     -d '{
-        "model": "deepseek-v4-flash",
+        "model": "/workspace/shared_assets/OssSGLangMeetup/model/Qwen3.8-27B",
         "messages": [{"role": "user", "content": "简单讲述一下华为昇腾950PR这个算力?"}]
     }'
 ```
