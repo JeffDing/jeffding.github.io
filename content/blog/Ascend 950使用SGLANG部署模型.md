@@ -183,7 +183,6 @@ NPU：4*Ascend950PR
 
 MODEL_PATH=/workspace/shared_assets/OssSGLangMeetup/model/DeepSeek-V4-Flash-0731
 
-MODEL_PATH=/home/openmind/models/DeepSeek-V4-Flash-0731
 source /usr/local/Ascend/ascend-toolkit/latest/set_env.sh
 source /usr/local/Ascend/nnal/atb/set_env.sh
 source /usr/local/Ascend/ascend-toolkit/latest/opp/vendors/customize/bin/set_env.bash
