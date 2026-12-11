@@ -65,9 +65,9 @@ pip install modelscope
 modelscope download --model MiniMax/MiniMax-H3-Image --local_dir ./models/MiniMax-H3-Image
 ```
 
-# VLLM\-Ascend部署
+# VLLM-Ascend部署
 
-## 安装VLLM\-Ascend
+## 安装VLLM-Ascend
 
 ```Bash
 # Install vLLM.
