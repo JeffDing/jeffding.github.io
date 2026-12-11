@@ -255,27 +255,4 @@ curl -fsS http://127.0.0.1:8000/v1/images/edits \
   | jq -er '.data[0].b64_json' | base64 -d > edit-4096.png
 ```
 
-# 参考资料
-
-**MiniMax H3-Image使用指南：**
-
-https://gitcode.com/Ascend/MindIE-SD/blob/dev/examples/minimax-h3-image/infer.md
-
-**MiniMax H3-Image官方模型与示例：**
-
-https://huggingface.co/MiniMaxAI/MiniMax-H3-Image
-
-**vLLM-Omni开源仓库：**
-
-https://github.com/vllm-project/vllm-omni
-
-**MindIE SD开源社区：**
-
-https://gitcode.com/Ascend/MindIE-SD
-
-**昇腾基于vLLM-Omni x MindIE SD支持Minimax H3-Image，4K生图进入秒级时代：**
-
-https://mp\.weixin\.qq\.com/s/lmvu1lOHPa2T\_CA2NL\-GBw
-
-
 
