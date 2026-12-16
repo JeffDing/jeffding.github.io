@@ -2,7 +2,7 @@
 
 平台：HiDevLab
 
-NPU：
+NPU：  
 1 * Ascend910C  
 2 * Ascend910B  
 1 * Ascend950DT  
