@@ -4,7 +4,7 @@
 
 NPU：1*Ascend910C
 
-CANN：9.1.0
+CANN：9.2.1
 
 
 # 环境配置
@@ -80,7 +80,7 @@ VLLM_TARGET_DEVICE=empty pip install -e . \
 cd ..
 
 # Install vLLM Ascend.
-git clone --depth 1 https://github.com/vllm-project/vllm-ascend.git
+git clone -b v0.34.0rc1 --depth 1 https://github.com/vllm-project/vllm-ascend.git
 cd vllm-ascend
 git submodule update --init --recursive
 pip install -e . \
@@ -99,7 +99,7 @@ pip install cann-shmem  --index-url https://ascend.devcloud.huaweicloud.com/cann
 ## 安装VLLM-Omni
 
 ```Bash
-git clone https://github.com/vllm-project/vllm-omni --depth 1
+git clone https://github.com/vllm-project/vllm-omni --depth 1 -b v0.34.0rc1
 cd vllm-omni
 pip install -r requirements/npu.txt \
     --extra-index-url https://mirrors.huaweicloud.com/ascend/repos/pypi \
