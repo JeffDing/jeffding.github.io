@@ -115,7 +115,7 @@ VLLM_OMNI_TARGET_DEVICE=npu pip install -e . --no-build-isolation -i https://mir
 
 ### 单卡
 Ascend 910B 单卡offloda方案
-```
+```Bash
 export MODEL=/workspace/models/MiniMax-H3-Image 
 export PYTHONDONTWRITEBYTECODE=1
 export HF_HUB_OFFLINE=1
@@ -135,7 +135,7 @@ vllm serve "${MODEL}" --omni \
 ```
 
 Ascend910 A2/A3 2卡部署方案
-```
+```Bash
 export MODEL=/workspace/models/MiniMax-H3-Image
 export PYTHONDONTWRITEBYTECODE=1
 export HF_HUB_OFFLINE=1
