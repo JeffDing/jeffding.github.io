@@ -181,7 +181,7 @@ vllm serve "${MODEL}" --omni \
 curl -fsS http://127.0.0.1:8000/v1/images/generations \
   -H 'Content-Type: application/json' \
   -d '{
-    "model":"MiniMaxAI/MiniMax-H3-Image",
+    "model":"MiniMax-H3-Image",
     "prompt":"Documentary photograph of a lighthouse keeper on a cliff at dawn, Kodak Portra 400",
     "size":"2048x2048",
     "seed":42,
@@ -260,7 +260,7 @@ sglang serve /workspace/models/MiniMax-H3-Image \
 curl -fsS http://127.0.0.1:8000/v1/images/generations \
   -H 'Content-Type: application/json' \
   -d '{
-    "model":"MiniMaxAI/MiniMax-H3-Image",
+    "model":"MiniMax-H3-Image",
     "prompt":"一个满负荷工作的超级计算机机房，场景中是一排雄伟的计算机机柜",
     "size":"2048x1080",
     "seed":42,
