@@ -3,9 +3,9 @@
 平台：HiDevLab
 
 NPU：
-1 * Ascend910C
-2 * Ascend910B
-1 * Ascend950DT
+1 * Ascend910C  
+2 * Ascend910B  
+1 * Ascend950DT  
 
 CANN：9.2.1
 
