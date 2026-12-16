@@ -2,7 +2,10 @@
 
 平台：HiDevLab
 
-NPU：1*Ascend910C
+NPU：
+1 * Ascend910C
+2 * Ascend910B
+1 * Ascend950DT
 
 CANN：9.2.1
 
@@ -124,7 +127,10 @@ vllm serve "${MODEL}" --omni \
   --host 127.0.0.1 --port 18089 \
   --served-model-name MiniMaxAI/MiniMax-H3-Image \
   --enforce-eager \
-  --num-gpus 1 \
+  --num-gpus 4 \
+  --tensor-parallel-size 1 \
+  --usp 4 \
+  --text-encoder-tp-size 4 \
   --diffusion-offload-config '{"mode":"layer","components":["dit"]}'
 ```
 
