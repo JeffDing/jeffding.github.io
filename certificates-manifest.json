@@ -1,89 +1,89 @@
 {
-  "generatedAt": "2026-12-13T04:33:25",
+  "generatedAt": "2026-12-16T15:58:02",
   "certificates": [
     {
       "name": "2025昇腾优秀开发者",
-      "file": "2025昇腾优秀开发者.png",
-      "src": "content/certificates/2025昇腾优秀开发者.png",
-      "ext": "png"
+      "file": "2025昇腾优秀开发者.webp",
+      "src": "content/certificates/2025昇腾优秀开发者.webp",
+      "ext": "webp"
     },
     {
       "name": "2026HCDG核心贡献者",
-      "file": "2026HCDG核心贡献者.png",
-      "src": "content/certificates/2026HCDG核心贡献者.png",
-      "ext": "png"
+      "file": "2026HCDG核心贡献者.webp",
+      "src": "content/certificates/2026HCDG核心贡献者.webp",
+      "ext": "webp"
     },
     {
       "name": "2026华为云云享专家",
-      "file": "2026华为云云享专家.jpg",
-      "src": "content/certificates/2026华为云云享专家.jpg",
-      "ext": "jpg"
+      "file": "2026华为云云享专家.webp",
+      "src": "content/certificates/2026华为云云享专家.webp",
+      "ext": "webp"
     },
     {
       "name": "2026年度昇腾优秀布道师",
-      "file": "2026年度昇腾优秀布道师.jpg",
-      "src": "content/certificates/2026年度昇腾优秀布道师.jpg",
-      "ext": "jpg"
+      "file": "2026年度昇腾优秀布道师.webp",
+      "src": "content/certificates/2026年度昇腾优秀布道师.webp",
+      "ext": "webp"
     },
     {
       "name": "2026年度昇腾优秀开源贡献者",
-      "file": "2026年度昇腾优秀开源贡献者.jpg",
-      "src": "content/certificates/2026年度昇腾优秀开源贡献者.jpg",
-      "ext": "jpg"
+      "file": "2026年度昇腾优秀开源贡献者.webp",
+      "src": "content/certificates/2026年度昇腾优秀开源贡献者.webp",
+      "ext": "webp"
     },
     {
       "name": "2026昇腾社区优秀贡献奖",
-      "file": "2026昇腾社区优秀贡献奖.jpg",
-      "src": "content/certificates/2026昇腾社区优秀贡献奖.jpg",
-      "ext": "jpg"
+      "file": "2026昇腾社区优秀贡献奖.webp",
+      "src": "content/certificates/2026昇腾社区优秀贡献奖.webp",
+      "ext": "webp"
     },
     {
       "name": "AI框架开发者认证（入门级）",
-      "file": "AI框架开发者认证（入门级）.png",
-      "src": "content/certificates/AI框架开发者认证（入门级）.png",
-      "ext": "png"
+      "file": "AI框架开发者认证（入门级）.webp",
+      "src": "content/certificates/AI框架开发者认证（入门级）.webp",
+      "ext": "webp"
     },
     {
       "name": "MindSpore资深开发者",
-      "file": "MindSpore资深开发者.jpg",
-      "src": "content/certificates/MindSpore资深开发者.jpg",
-      "ext": "jpg"
+      "file": "MindSpore资深开发者.webp",
+      "src": "content/certificates/MindSpore资深开发者.webp",
+      "ext": "webp"
     },
     {
       "name": "书生大模型实战应（沐曦魔乐专场）论文分类微调打榜赛三等奖",
-      "file": "书生大模型实战应（沐曦魔乐专场）论文分类微调打榜赛三等奖.jpg",
-      "src": "content/certificates/书生大模型实战应（沐曦魔乐专场）论文分类微调打榜赛三等奖.jpg",
-      "ext": "jpg"
+      "file": "书生大模型实战应（沐曦魔乐专场）论文分类微调打榜赛三等奖.webp",
+      "src": "content/certificates/书生大模型实战应（沐曦魔乐专场）论文分类微调打榜赛三等奖.webp",
+      "ext": "webp"
     },
     {
       "name": "推理开发者认证（入门级）",
-      "file": "推理开发者认证（入门级）.png",
-      "src": "content/certificates/推理开发者认证（入门级）.png",
-      "ext": "png"
+      "file": "推理开发者认证（入门级）.webp",
+      "src": "content/certificates/推理开发者认证（入门级）.webp",
+      "ext": "webp"
     },
     {
       "name": "第四届中国软件开源创新大赛三等奖",
-      "file": "第四届中国软件开源创新大赛三等奖.jpg",
-      "src": "content/certificates/第四届中国软件开源创新大赛三等奖.jpg",
-      "ext": "jpg"
+      "file": "第四届中国软件开源创新大赛三等奖.webp",
+      "src": "content/certificates/第四届中国软件开源创新大赛三等奖.webp",
+      "ext": "webp"
     },
     {
       "name": "算子开发者认证（入门级）",
-      "file": "算子开发者认证（入门级）.png",
-      "src": "content/certificates/算子开发者认证（入门级）.png",
-      "ext": "png"
+      "file": "算子开发者认证（入门级）.webp",
+      "src": "content/certificates/算子开发者认证（入门级）.webp",
+      "ext": "webp"
     },
     {
       "name": "训练开发者认证（入门级）",
-      "file": "训练开发者认证（入门级）.png",
-      "src": "content/certificates/训练开发者认证（入门级）.png",
-      "ext": "png"
+      "file": "训练开发者认证（入门级）.webp",
+      "src": "content/certificates/训练开发者认证（入门级）.webp",
+      "ext": "webp"
     },
     {
       "name": "魔乐社区【AI乐构】模型量化活动量化卓越奖",
-      "file": "魔乐社区【AI乐构】模型量化活动量化卓越奖.png",
-      "src": "content/certificates/魔乐社区【AI乐构】模型量化活动量化卓越奖.png",
-      "ext": "png"
+      "file": "魔乐社区【AI乐构】模型量化活动量化卓越奖.webp",
+      "src": "content/certificates/魔乐社区【AI乐构】模型量化活动量化卓越奖.webp",
+      "ext": "webp"
     }
   ]
 }
