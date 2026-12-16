@@ -114,7 +114,46 @@ VLLM_OMNI_TARGET_DEVICE=npu pip install -e . --no-build-isolation -i https://mir
 ## 部署模型
 
 ### 单卡
+Ascend 910B 单卡offloda方案
+```
+export MODEL=/workspace/models/MiniMax-H3-Image 
+export PYTHONDONTWRITEBYTECODE=1
+export HF_HUB_OFFLINE=1
+export TRANSFORMERS_OFFLINE=1
+export PYTORCH_NPU_ALLOC_CONF=expandable_segments:True
+export HCCL_NPU_SOCKET_PORT_RANGE="auto"
 
+vllm serve "${MODEL}" --omni \
+  --host 127.0.0.1 --port 8000 \
+  --served-model-name MiniMax-H3-Image \
+  --enforce-eager \
+  --num-gpus 1 \
+  --tensor-parallel-size 1 \
+  --usp 1 \
+  --text-encoder-tp-size 1 \
+  --diffusion-offload-config '{"mode":"layer","components":["dit","text_encoder"]}'
+```
+
+Ascend910 A2/A3 2卡部署方案
+```
+export MODEL=/workspace/models/MiniMax-H3-Image
+export PYTHONDONTWRITEBYTECODE=1
+export HF_HUB_OFFLINE=1
+export TRANSFORMERS_OFFLINE=1
+export PYTORCH_NPU_ALLOC_CONF=expandable_segments:True
+export HCCL_NPU_SOCKET_PORT_RANGE="auto"
+
+vllm serve "${MODEL}" --omni \
+  --host 127.0.0.1 --port 8000 \
+  --served-model-name MiniMax-H3-Image \
+  --enforce-eager \
+  --num-gpus 2 \
+  --tensor-parallel-size 2 \
+  --usp 1 \
+  --text-encoder-tp-size 2
+```
+
+Ascend950PR部署
 ```Bash
 export MODEL=/workspace/models/MiniMax-H3-Image
 export PYTHONDONTWRITEBYTECODE=1
@@ -124,8 +163,8 @@ export PYTORCH_NPU_ALLOC_CONF=expandable_segments:True
 export HCCL_NPU_SOCKET_PORT_RANGE="auto"
 
 vllm serve "${MODEL}" --omni \
-  --host 127.0.0.1 --port 18089 \
-  --served-model-name MiniMaxAI/MiniMax-H3-Image \
+  --host 127.0.0.1 --port 8000 \
+  --served-model-name MiniMax-H3-Image \
   --enforce-eager \
   --num-gpus 4 \
   --tensor-parallel-size 1 \
@@ -177,7 +216,7 @@ pip install memfabric-zbal==1.1.3
 pip install memcache_hybrid==1.2.1
 ```
 
-### 安装SGL\-Kernel
+### 安装SGL-Kernel
 
 ```Bash
 git clone https://github.com/sgl-project/sgl-kernel-npu --depth 1
