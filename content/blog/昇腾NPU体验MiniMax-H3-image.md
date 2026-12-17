@@ -114,7 +114,7 @@ VLLM_OMNI_TARGET_DEVICE=npu pip install -e . --no-build-isolation -i https://mir
 ## 部署模型
 
 ### 单卡
-Ascend 910B 单卡offloda方案
+Ascend 910B 单卡offlodd方案
 ```Bash
 export MODEL=/workspace/models/MiniMax-H3-Image 
 export PYTHONDONTWRITEBYTECODE=1
