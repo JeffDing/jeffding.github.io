@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T02:59:44",
+  "generatedAt": "2026-12-19T09:59:21",
   "posts": [
     {
       "slug": "昇腾NPU体验MiniMax-H3-image",
@@ -13,6 +13,13 @@
       "title": "Ascend 950使用SGLANG部署模型",
       "date": "2026-12-19",
       "summary": "环境配置 环境信息 Python：3.12 CANN版本：CANN9.1.0 Torch：2.10.0+cpu TorchNPU：2.10.0.post6 SGLang：0.5.21+npu sglkernelnpu：2…",
+      "readingTime": 3
+    },
+    {
+      "slug": "Ascend 910B2 2卡使用SGLANG部署Qwen3.8-27B",
+      "title": "Ascend 910B2 2卡使用SGLANG部署Qwen3.8-27B",
+      "date": "2026-12-19",
+      "summary": "环境信息 Python：3.12 CANN版本：CANN 9.2.1 Torch：2.10.0+cpu TorchNPU：2.10.0.post6 SGLang：0.5.23+npu sgl\\kernel\\npu：202…",
       "readingTime": 3
     }
   ]
