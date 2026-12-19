@@ -46,7 +46,7 @@ pip install memcache_hybrid==1.2.1
 ## 安装SGL-Kernel
 
 ```Bash
-git clone https://github.com/sgl-project/sgl-kernel-npu --depth 1
+git clone https://github.com/sgl-project/sgl-kernel-npu --depth 1 -b 2026.9.0
 # 安装DeepEP
 # A5: bash build.sh -a deepep Ascend950
 # A3: bash build.sh -a deepep
@@ -64,7 +64,7 @@ pip install output/sgl_kernel_npu-2026.9.0-cp312-cp312-linux_aarch64.whl
 ## 从源码安装 SGLang
 
 ```Plain Text
-git clone https://github.com/sgl-project/sglang.git --depth 1
+git clone https://github.com/sgl-project/sglang.git -b v0.5.21 --depth 1
 cd sglang
 mv python/pyproject_npu.toml python/pyproject.toml
 pip install -e python[all_npu]
