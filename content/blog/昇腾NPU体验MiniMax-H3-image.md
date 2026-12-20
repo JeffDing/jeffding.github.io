@@ -9,7 +9,6 @@ NPU：
 
 CANN：9.2.1
 
-
 # 环境配置
 
 ## 安装conda
@@ -48,7 +47,7 @@ pip install \
 pip install --no-deps \
     --extra-index-url https://mirrors.huaweicloud.com/ascend/repos/pypi \
     "flash-linear-attention-npu-a5==26.9.1"
-    
+
 '''
 flash-linear-attention安装包文件名
 a2：flash-linear-attention-npu-a2
@@ -96,7 +95,7 @@ cd ..
 ## 安装依赖
 
 ```Bash
-pip install cann-shmem  --index-url https://ascend.devcloud.huaweicloud.com/cann/pypi/simple/
+pip install cann-shmem --index-url https://ascend.devcloud.huaweicloud.com/cann/pypi/simple/
 ```
 
 ## 安装VLLM-Omni
@@ -114,7 +113,9 @@ VLLM_OMNI_TARGET_DEVICE=npu pip install -e . --no-build-isolation -i https://mir
 ## 部署模型
 
 ### 单卡
-Ascend 910B 单卡offlodd方案
+
+Ascend 910B 单卡 offload 方案
+
 ```Bash
 export MODEL=/workspace/models/MiniMax-H3-Image 
 export PYTHONDONTWRITEBYTECODE=1
@@ -135,6 +136,7 @@ vllm serve "${MODEL}" --omni \
 ```
 
 Ascend910 A2/A3 2卡部署方案
+
 ```Bash
 export MODEL=/workspace/models/MiniMax-H3-Image
 export PYTHONDONTWRITEBYTECODE=1
@@ -153,7 +155,8 @@ vllm serve "${MODEL}" --omni \
   --text-encoder-tp-size 2
 ```
 
-Ascend950PR部署
+Ascend950PR 部署
+
 ```Bash
 export MODEL=/workspace/models/MiniMax-H3-Image
 export PYTHONDONTWRITEBYTECODE=1
@@ -256,7 +259,7 @@ sglang serve /workspace/models/MiniMax-H3-Image \
 
 ### 文生图
 
-```C++
+```Bash
 curl -fsS http://127.0.0.1:8000/v1/images/generations \
   -H 'Content-Type: application/json' \
   -d '{
@@ -299,5 +302,3 @@ curl -fsS http://127.0.0.1:8000/v1/images/edits \
   -F 'response_format=b64_json' -F 'output_format=png' \
   | jq -er '.data[0].b64_json' | base64 -d > edit-4096.png
 ```
-
-
