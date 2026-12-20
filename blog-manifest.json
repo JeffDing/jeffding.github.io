@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-19T09:59:21",
+  "generatedAt": "2026-12-20T23:07:53",
   "posts": [
     {
       "slug": "昇腾NPU体验MiniMax-H3-image",
       "title": "昇腾NPU体验MiniMax-H3-image",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "summary": "环境介绍 平台：HiDevLab NPU： 1 Ascend910C 2 Ascend910B 1 Ascend950DT CANN：9.2.1 环境配置 安装conda 安装TorchNPU 安装Triton-Asce…",
       "readingTime": 1
     },
     {
       "slug": "Ascend 950使用SGLANG部署模型",
       "title": "Ascend 950使用SGLANG部署模型",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "summary": "环境配置 环境信息 Python：3.12 CANN版本：CANN9.1.0 Torch：2.10.0+cpu TorchNPU：2.10.0.post6 SGLang：0.5.21+npu sglkernelnpu：2…",
       "readingTime": 3
     },
     {
       "slug": "Ascend 910B2 2卡使用SGLANG部署Qwen3.8-27B",
       "title": "Ascend 910B2 2卡使用SGLANG部署Qwen3.8-27B",
-      "date": "2026-12-19",
-      "summary": "环境信息 Python：3.12 CANN版本：CANN 9.2.1 Torch：2.10.0+cpu TorchNPU：2.10.0.post6 SGLang：0.5.23+npu sgl\\kernel\\npu：202…",
+      "date": "2026-12-20",
+      "summary": "环境信息 Python：3.12 CANN版本：CANN 9.2.1 Torch：2.10.0+cpu TorchNPU：2.10.0.post6 SGLang：0.5.23+npu sglkernelnpu：2026…",
       "readingTime": 3
     }
   ]
