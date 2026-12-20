@@ -14,23 +14,22 @@ SGLang：0.5.21+npu
 
 sgl_kernel_npu：2026.9.0
 
-
 ## 安装libGL
 
-```Plain Text
+```Bash
 yum install -y mesa-libGL libglvnd-glx
 ```
 
 ## 安装Pytorch
 
-```Plain Text
+```Bash
 pip install torch==2.10 torchvision torchaudio==2.10 --index-url https://download.pytorch.org/whl/cpu
 pip install torch-npu==2.10.post7
 ```
 
 ## 安装Triton-Ascend
 
-```Plain Text
+```Bash
 pip install triton-ascend==3.2.2 --extra-index-url=https://triton-ascend.osinfra.cn/pypi/simple
 ```
 
@@ -63,7 +62,7 @@ pip install output/sgl_kernel_npu-2026.9.0-cp312-cp312-linux_aarch64.whl
 
 ## 从源码安装 SGLang
 
-```Plain Text
+```Bash
 git clone https://github.com/sgl-project/sglang.git -b v0.5.21 --depth 1
 cd sglang
 mv python/pyproject_npu.toml python/pyproject.toml
@@ -139,7 +138,7 @@ Vulnerabilities:
 
 NPU：4*Ascend950PR
 
-```YAML
+```Text
 +-------------------------------------------------------------------------------------------------+
 | npu-smi 25.7.rc1.10                              Version: 25.7.rc1.10                           |
 +--------+------------------+---------------+-----------------------------------------------------+
@@ -241,7 +240,7 @@ python -m sglang.launch_server \
 
 ### 对话测试
 
-```C++
+```Bash
 # ============================================================
 # Before running, update the following variables:
 #   HOST: the server host address (e.g., localhost)
@@ -262,7 +261,7 @@ curl http://127.0.0.1:6688/v1/chat/completions \
 
 #### 部署命令
 
-```Plain Text
+```Bash
 MODEL_PATH=/workspace/shared_assets/OssSGLangMeetup/model/DeepSeek-V4-Flash-0731
 
 source /usr/local/Ascend/ascend-toolkit/latest/set_env.sh
@@ -354,7 +353,7 @@ sgl-eval run gsm8k \
 
 运行结果
 
-```Plain Text
+```Text
 Run directory: /root/.sgl_eval/sgl_eval_gsm8k_20261114-132022
 gsm8k: 100%|█████████████████████████████████████████████████████████████████████████████████| 10/10 [00:09<00:00,  1.10it/s, acc=100.00%, truncated=0/10 (0.00%)]
 == gsm8k ==
@@ -394,7 +393,7 @@ python -m sglang.benchmark.serving \
 
 完整报告
 
-```Java
+```Text
 ============ Serving Benchmark Result ============
 Backend:                                 sglang    
 Traffic request rate:                    inf       
@@ -524,7 +523,7 @@ sgl-eval run gsm8k \
 
 运行结果
 
-```Plain Text
+```Text
 Run directory: /root/.sgl_eval/sgl_eval_gsm8k_20261114-132308
 gsm8k: 100%|█████████████████████████████████████████████████████████████████████████████████| 10/10 [00:20<00:00,  2.04s/it, acc=100.00%, truncated=0/10 (0.00%)]
 == gsm8k ==
@@ -564,7 +563,7 @@ python -m sglang.benchmark.serving \
 
 完整报告
 
-```Java
+```Text
 ============ Serving Benchmark Result ============
 Backend:                                 sglang    
 Traffic request rate:                    inf       
@@ -629,7 +628,7 @@ Max ITL (ms):                            8299.24
 
 ### NPU
 
-```Plain Text
+```Text
 +-------------------------------------------------------------------------------------------------+
 | npu-smi 25.7.rc1.10                              Version: 25.7.rc1.10                           |
 +--------+------------------+---------------+-----------------------------------------------------+
@@ -701,18 +700,18 @@ sglang serve \
 
 ### 对话测试
 
-```C++
+```Bash
 curl http://127.0.0.1:6688/v1/chat/completions \
     -H "Content-Type: application/json" \
     -d '{
-        "model": "/workspace/shared_assets/OssSGLangMeetup/model/Qwen3.8-27B“,
+        "model": "/workspace/shared_assets/OssSGLangMeetup/model/Qwen3.8-27B",
         "messages": [{"role": "user", "content": "简单讲述一下华为昇腾950PR这个算力?"}]
     }'
 ```
 
 ### 精度测试
 
-```Plain Text
+```Bash
 evalscope eval \
  --model /workspace/shared_assets/OssSGLangMeetup/model/Qwen3.8-27B \
  --api-url http://localhost:6688/v1 \
@@ -724,7 +723,7 @@ evalscope eval \
 
 测试结果
 
-```Bash
+```Text
 gsm8k report table:
 ┌─────────────┬───────────┬────────────┬──────────┬───────┬───────────┬─────────┐
 │ Model       │ Dataset   │ Metric     │ Subset   │   Num │   Correct │ Score   │
@@ -841,7 +840,7 @@ python3 -m sglang.benchmark.serving \
 
 测试结果
 
-```Java
+```Text
 ============ Serving Benchmark Result ============
 Backend:                                 sglang    
 Traffic request rate:                    inf       
@@ -950,7 +949,7 @@ sglang serve \
 
 ### 对话测试
 
-```C++
+```Bash
 curl http://127.0.0.1:6688/v1/chat/completions \
     -H "Content-Type: application/json" \
     -d '{
@@ -961,7 +960,7 @@ curl http://127.0.0.1:6688/v1/chat/completions \
 
 ### 精度测试
 
-```Plain Text
+```Bash
 evalscope eval \
  --model /workspace/shared_assets/OssSGLangMeetup/model/Qwen3.8-27B-w8a8 \
  --api-url http://localhost:6688/v1 \
@@ -973,7 +972,7 @@ evalscope eval \
 
 测试结果
 
-```SQL
+```Text
 gsm8k report table:
 ┌──────────────────┬───────────┬────────────┬──────────┬───────┬───────────┬─────────┐
 │ Model            │ Dataset   │ Metric     │ Subset   │   Num │   Correct │ Score   │
@@ -1078,7 +1077,7 @@ python3 -m sglang.benchmark.serving \
 
 测试结果
 
-```Java
+```Text
 ============ Serving Benchmark Result ============
 Backend:                                 sglang    
 Traffic request rate:                    inf       
@@ -1115,7 +1114,7 @@ P90 TPOT (ms):                           89.15
 P95 TPOT (ms):                           95.21     
 P99 TPOT (ms):                           96.36     
 ---------------Inter-Token Latency----------------
-Mean ITL (ms):                           69.67     
+Mean ITL (ms):                            69.67     
 Median ITL (ms):                         67.71     
 P90 ITL (ms):                            73.64     
 P95 ITL (ms):                            74.59     
@@ -1123,4 +1122,3 @@ P99 ITL (ms):                            76.27
 Max ITL (ms):                            25428.81  
 ==================================================
 ```
-
