@@ -1,31 +1,38 @@
 {
-  "generatedAt": "2026-12-22T01:14:20",
+  "generatedAt": "2026-12-23T23:48:39",
   "posts": [
     {
       "slug": "昇腾NPU体验MiniMax-H3-image",
       "title": "昇腾NPU体验MiniMax-H3-image",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "summary": "环境介绍 平台：HiDevLab NPU： 1 Ascend910C 2 Ascend910B 1 Ascend950DT CANN：9.2.1 环境配置 安装conda 安装TorchNPU 安装Triton-Asce…",
+      "readingTime": 1
+    },
+    {
+      "slug": "VLLM-Ascend部署推理Qwen4",
+      "title": "VLLM-Ascend部署推理Qwen4",
+      "date": "2026-12-23",
+      "summary": "环境信息 硬件环境 NPU：1 × Ascend910C 软件版本号 | 组件 | 版本 | | --- | --- | | torch | 2.10.0+cpu | | torch-npu | 2.10.0 | | C…",
       "readingTime": 1
     },
     {
       "slug": "VLLM Meetup笔记",
       "title": "VLLM Meetup笔记",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "summary": "VLLM 部署 环境信息 硬件环境 NPU：4×Ascend 910B 软件版本号 | 组件 | 版本 | |------|------| | torch | 2.10.0+cpu | | torch-npu | 2.1…",
       "readingTime": 9
     },
     {
       "slug": "Ascend 950使用SGLANG部署模型",
       "title": "Ascend 950使用SGLANG部署模型",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "summary": "环境配置 环境信息 Python：3.12 CANN版本：CANN9.1.0 Torch：2.10.0+cpu TorchNPU：2.10.0.post6 SGLang：0.5.21+npu sglkernelnpu：2…",
       "readingTime": 3
     },
     {
       "slug": "Ascend 910B2 2卡使用SGLANG部署Qwen3.8-27B",
       "title": "Ascend 910B2 2卡使用SGLANG部署Qwen3.8-27B",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "summary": "环境信息 Python：3.12 CANN版本：CANN 9.2.1 Torch：2.10.0+cpu TorchNPU：2.10.0.post6 SGLang：0.5.23+npu sglkernelnpu：2026…",
       "readingTime": 3
     }
