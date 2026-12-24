@@ -105,6 +105,11 @@ pip uninstall opencv-python
 pip install opencv-python-headless
 ```
 
+## 安装Numpy
+```bash
+pip install numpy==2.2.6
+```
+
 ## VLLM-Ascend
 
 ### 安装 VLLM-Ascend
@@ -126,7 +131,7 @@ git clone https://github.com/vllm-project/vllm-ascend.git
 cd vllm-ascend
 git fetch origin 1557e5b953862b938509cefaa8bfd7b03fa17524
 git checkout 1557e5b953862b938509cefaa8bfd7b03fa17524
-pip install -e . \
+pip install -v -e . \
     --extra-index-url https://download.pytorch.org/whl/cpu/ \
     --extra-index-url https://repo.huaweicloud.com/ascend/repos/pypi \
     --extra-index-url https://repo.huaweicloud.com/ascend/repos/pypi/nightly
