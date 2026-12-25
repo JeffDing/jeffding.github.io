@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T23:15:45",
+  "generatedAt": "2026-12-25T23:17:57",
   "posts": [
     {
       "slug": "昇腾NPU体验MiniMax-H3-image",
@@ -12,7 +12,7 @@
       "slug": "VLLM-Ascend部署推理Qwen4",
       "title": "VLLM-Ascend部署推理Qwen4",
       "date": "2026-12-25",
-      "summary": "VLLM-Ascend 部署推理 Qwen4 环境信息 硬件环境 NPU： 1 × Ascend910C 2 × Ascend910B 1 × Ascend950PR 软件版本号 | 组件 | 版本 | | --- |…",
+      "summary": "环境信息 硬件环境 NPU： 1 × Ascend910C 2 × Ascend910B 1 × Ascend950PR 软件版本号 | 组件 | 版本 | | --- | --- | | torch | 2.10.0+…",
       "readingTime": 1
     },
     {
