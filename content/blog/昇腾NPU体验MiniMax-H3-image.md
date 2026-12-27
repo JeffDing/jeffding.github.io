@@ -42,11 +42,11 @@ pip install torch-npu==2.10.post7
 pip uninstall -y triton triton-ascend
 pip install \
     --extra-index-url https://mirrors.huaweicloud.com/ascend/repos/pypi \
-    "triton-ascend===3.6.0.post2"
+    "triton-ascend===3.6.0.post3"
 
 pip install --no-deps \
     --extra-index-url https://mirrors.huaweicloud.com/ascend/repos/pypi \
-    "flash-linear-attention-npu-a5==26.9.1"
+    "flash-linear-attention-npu-a5==26.11.0"
 
 '''
 flash-linear-attention安装包文件名
