@@ -4,7 +4,7 @@
 | --- | --- |
 | 平台 | 焕新社区 |
 | NPU | 2 × Ascend910B |
-| CANN | 9.2.1 |
+| CANN | 9.3.0 |
 | VLLM | 0.34.0+empty |
 | VLLM-Ascend | 0.34.0rc1 |
 | 镜像 | vLLM-Omni_0.34.0rc1 |
@@ -72,7 +72,7 @@ pip uninstall -y smg-grpc-servicer smg-grpc-proto
 ```bash
 # 创建目录存放文件
 mkdir toos
-cd toos
+cd tools
 
 # 安装 vLLM
 git clone -b v0.34.0 --depth 1 https://github.com/vllm-project/vllm.git
@@ -119,6 +119,8 @@ modelscope download --model MiniMax/MiniMax-H3-Image \
 
 ### 部署模型
 
+#### 多卡部署
+
 ```bash
 export MODEL=/tmp/models/MiniMax-H3-Image
 export PYTHONDONTWRITEBYTECODE=1
@@ -131,16 +133,82 @@ vllm serve "${MODEL}" --omni \
     --host 127.0.0.1 \
     --port 8000 \
     --served-model-name MiniMax-H3-Image \
-    --enforce-eager \
     --num-gpus 2 \
     --usp 2 \
     --diffusion-offload-config '{"mode":"layer","components":["dit"]}'
 ```
 
+执行时的资源占用情况：
+
+```text
++------------------------------------------------------------------------------------------------+
+| npu-smi 25.5.2                   Version: 25.5.2                                               |
++---------------------------+---------------+----------------------------------------------------+
+| NPU   Name                | Health        | Power(W)    Temp(C)           Hugepages-Usage(page)|
+| Chip                      | Bus-Id        | AICore(%)   Memory-Usage(MB)  HBM-Usage(MB)        |
++===========================+===============+====================================================+
+| 2     910B2               | OK            | 189.3       34                0    / 0             |
+| 0                         | 0000:C2:00.0  | 36          0    / 0          60931/ 65536         |
++===========================+===============+====================================================+
+| 3     910B2               | OK            | 190.8       40                0    / 0             |
+| 0                         | 0000:02:00.0  | 39          0    / 0          11791/ 65536         |
++===========================+===============+====================================================+
++---------------------------+---------------+----------------------------------------------------+
+| NPU     Chip              | Process id    | Process name             | Process memory(MB)      |
++===========================+===============+====================================================+
+| 2       0                 | 288741        | vLLM-OmniDiff            | 57535                   |
++===========================+===============+====================================================+
+| 3       0                 | 288742        | vLLM-OmniDiff            | 8392                    |
++===========================+===============+====================================================+
+```
+
+#### 单卡部署
+
+```bash
+export MODEL=/tmp/models/MiniMax-H3-Image
+export PYTHONDONTWRITEBYTECODE=1
+export HF_HUB_OFFLINE=1
+export TRANSFORMERS_OFFLINE=1
+export PYTORCH_NPU_ALLOC_CONF=expandable_segments:True
+MINDIESD_DIR="$(python3 -c 'import mindiesd, os; print(os.path.dirname(mindiesd.__file__))')"
+export ASCEND_CUSTOM_OPP_PATH="${MINDIESD_DIR}/ops/vendors/customize_transformer:${MINDIESD_DIR}/ops/vendors/aie_ascendc"
+
+vllm serve "${MODEL}" --omni \
+    --host 127.0.0.1 \
+    --port 8000 \
+    --served-model-name MiniMax-H3-Image \
+    --enforce-eager \
+    --num-gpus 1 \
+    --diffusion-offload-config '{"mode":"layer","components":["dit","text_encoder"]}'
+```
+
+执行时的资源占用情况：
+
+```text
++------------------------------------------------------------------------------------------------+
+| npu-smi 25.5.2                   Version: 25.5.2                                               |
++---------------------------+---------------+----------------------------------------------------+
+| NPU   Name                | Health        | Power(W)    Temp(C)           Hugepages-Usage(page)|
+| Chip                      | Bus-Id        | AICore(%)   Memory-Usage(MB)  HBM-Usage(MB)        |
++===========================+===============+====================================================+
+| 1     910B2               | OK            | 200.5       37                0    / 0             |
+| 0                         | 0000:01:00.0  | 33          0    / 0          10032/ 65536         |
++===========================+===============+====================================================+
+| 3     910B2               | OK            | 92.6        37                0    / 0             |
+| 0                         | 0000:02:00.0  | 0           0    / 0          3444 / 65536         |
++===========================+===============+====================================================+
++---------------------------+---------------+----------------------------------------------------+
+| NPU     Chip              | Process id    | Process name             | Process memory(MB)      |
++===========================+===============+====================================================+
+| 1       0                 | 295031        | vllm                     | 6637                    |
++===========================+===============+====================================================+
+| No running processes found in NPU 3                                                            |
++===========================+===============+====================================================+
+```
+
 ### 模型推理
 
 ```bash
-unset http_proxy https_proxy all_proxy HTTP_PROXY HTTPS_PROXY ALL_PROXY
 
 curl -fsS http://127.0.0.1:8000/v1/images/generations \
     -H 'Content-Type: application/json' \
@@ -222,8 +290,6 @@ vllm serve /tmp/models/MiniMax-H3 \
 #### 720p
 
 ```bash
-unset http_proxy https_proxy all_proxy HTTP_PROXY HTTPS_PROXY ALL_PROXY
-
 # 1. 健康检查
 curl --fail http://127.0.0.1:8000/health && echo "  health OK"
 
@@ -250,8 +316,6 @@ ffmpeg -v error -i minimax-h3-t2va.mp4 \
 #### 1080p
 
 ```bash
-unset http_proxy https_proxy all_proxy HTTP_PROXY HTTPS_PROXY ALL_PROXY
-
 # 1. 健康检查
 curl --fail http://127.0.0.1:8000/health && echo "  health OK"
 
