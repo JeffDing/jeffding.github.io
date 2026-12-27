@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T08:21:17",
+  "generatedAt": "2026-12-27T08:23:28",
   "certificates": [
     {
       "name": "2025昇腾优秀开发者",
@@ -41,6 +41,12 @@
       "name": "AI框架开发者认证（入门级）",
       "file": "AI框架开发者认证（入门级）.webp",
       "src": "content/certificates/AI框架开发者认证（入门级）.webp",
+      "ext": "webp"
+    },
+    {
+      "name": "HCDG2026年度优秀贡献奖",
+      "file": "HCDG2026年度优秀贡献奖.webp",
+      "src": "content/certificates/HCDG2026年度优秀贡献奖.webp",
       "ext": "webp"
     },
     {
