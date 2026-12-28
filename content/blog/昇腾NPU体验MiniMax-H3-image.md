@@ -15,23 +15,7 @@
 
 ### 安装 CANN
 
-```bash
-# Ascend-cann 为驱动、Toolkit 合一包
-wget https://ascend-cann-open.obs.cn-north-4.myhuaweicloud.com/CANN/CANN%209.2.1/Ascend-cann_9.2.1_linux-aarch64.run
-bash ./Ascend-cann_9.2.1_linux-aarch64.run --install
-
-wget https://ascend-repo.obs.cn-east-2.myhuaweicloud.com/CANN/CANN%209.2.1/Ascend-cann-910b-ops_9.2.1_linux-aarch64.run
-bash ./Ascend-cann-910b-ops_9.2.1_linux-aarch64.run --install
-
-# 配置 Toolkit 环境变量（如下命令以 root 用户为例，请以实际安装路径为准）
-source /usr/local/Ascend/cann/set_env.sh
-
-wget https://ascend-repo.obs.cn-east-2.myhuaweicloud.com/CANN/CANN%209.2.1/Ascend-cann-nnal_9.2.1_linux-aarch64.run
-bash ./Ascend-cann-nnal_9.2.1_linux-aarch64.run --install
-
-# 配置 NNAL 包 ATB 加速库环境变量（如下命令以 root 用户为例，请以实际安装路径为准）
-source /usr/local/Ascend/nnal/atb/set_env.sh
-```
+前往官网查询安装说明：[https://www.hiascend.com/cann/download](https://www.hiascend.com/cann/download)
 
 ### 安装 conda
 
