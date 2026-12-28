@@ -1,18 +1,11 @@
 {
-  "generatedAt": "2026-12-28T03:06:03",
+  "generatedAt": "2026-12-28T03:06:26",
   "posts": [
     {
       "slug": "昇腾NPU体验MiniMax-H3-image",
       "title": "昇腾NPU体验MiniMax-H3-image",
       "date": "2026-12-28",
       "summary": "环境介绍 平台：HiDevLab NPU： 1 Ascend910C 2 Ascend910B 1 Ascend950DT CANN：9.2.1 环境配置 安装conda 安装TorchNPU 安装Triton-Asce…",
-      "readingTime": 1
-    },
-    {
-      "slug": "昇腾 NPU 体验 MiniMax-H3-image",
-      "title": "昇腾 NPU 体验 MiniMax-H3-image",
-      "date": "2026-12-28",
-      "summary": "环境介绍 硬件环境 NPU： 1 × Ascend910C 2 × Ascend910B 1 × Ascend950DT 软件版本 | 组件 | 版本 | | --- | --- | | CANN | 9.3.0 | 环…",
       "readingTime": 1
     },
     {
