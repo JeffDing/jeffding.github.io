@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T03:10:39",
+  "generatedAt": "2026-12-28T03:11:38",
   "posts": [
     {
       "slug": "昇腾NPU体验MiniMax-H3-image",
       "title": "昇腾NPU体验MiniMax-H3-image",
       "date": "2026-12-28",
-      "summary": "环境介绍 硬件环境 NPU： 1 × Ascend910C 2 × Ascend910B 1 × Ascend950DT 软件版本 CANN：9.2.1 环境配置 安装 CANN 安装 conda 安装 TorchNPU…",
+      "summary": "环境介绍 硬件环境 NPU： 1 × Ascend910C 2 × Ascend910B 1 × Ascend950DT 软件版本 CANN：9.2.1 环境配置 安装 CANN 前往官网查询安装说明：https://w…",
       "readingTime": 1
     },
     {
