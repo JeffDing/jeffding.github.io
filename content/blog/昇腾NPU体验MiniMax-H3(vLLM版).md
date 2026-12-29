@@ -101,13 +101,6 @@ VLLM_OMNI_TARGET_DEVICE=npu pip install -v -e . --no-build-isolation \
     -i https://mirrors.aliyun.com/pypi/simple
 ```
 
-### 安装新版本 Transformers 及 peft
-
-```bash
-pip install transformers==5.27.1
-pip install peft==0.22
-```
-
 ### 卸载 smg-grpc 包
 
 ```bash
